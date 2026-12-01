@@ -1,10 +1,20 @@
 ---
-// Persistent site sidebar: updates, FAQ topics, and archive entries.
+// Persistent site sidebar.
+//
+// "Projects" is always at the top: one link per tracked project (its landing
+// page). When you are inside a project's pages, that project's sections
+// (Updates / FAQ Topics / Archive) expand below its link. "About this site"
+// is a site-level link at the bottom.
+//
 // Fetches its own collections (Jekyll read site collections directly; this is
 // the Astro equivalent) so any page can just drop in <Sidebar />.
 // Items with external_url open in a new tab.
 import { getCollection } from 'astro:content';
+import { entriesForProject, entryUrl } from '../lib/collections';
 
+const projects = (await getCollection('projects')).sort((a, b) =>
+  a.id.localeCompare(b.id),
+);
 const updates = (await getCollection('updates'))
   .filter((e) => !e.data.draft)
   .sort((a, b) =>
@@ -13,61 +23,97 @@ const updates = (await getCollection('updates'))
 const topics = (await getCollection('topics')).sort((a, b) => a.id.localeCompare(b.id));
 const archive = (await getCollection('archive')).sort((a, b) => a.id.localeCompare(b.id));
 
-// Each section heading links to that section's index page (the home page
-// happens to lead with the updates feed; /updates/ is its dedicated twin).
-const groups = [
-  {
-    title: 'Updates',
-    href: '/updates/',
-    items: updates.map((e) => ({ title: e.data.title, url: `/updates/${e.id}/` })),
-  },
-  {
-    title: 'FAQ Topics',
-    href: '/topics/',
-    items: topics.map((e) => ({
-      title: e.data.title,
-      url: `/topics/${e.id}/`,
-      external_url: e.data.external_url,
-    })),
-  },
-  {
-    title: 'Archive',
-    href: '/archive/',
-    items: archive.map((e) => ({ title: e.data.title, url: `/archive/${e.id}/` })),
-  },
-];
-
 // Normalize /index.html → / (dev uses /, preview serves /index.html).
 const currentPath = Astro.url.pathname.replace(/index\.html$/, '');
+
+// Which project's pages are we on, if any?
+const currentProject =
+  projects.find(
+    (p) => currentPath === `/${p.id}/` || currentPath.startsWith(`/${p.id}/`),
+  ) ?? null;
+
+// The expanded sub-nav for the current project. Each section heading links
+// to that section's index page under the project.
+const groups = currentProject
+  ? [
+      {
+        title: 'Updates',
+        href: `/${currentProject.id}/updates/`,
+        items: entriesForProject(updates, currentProject.id).map((e) => ({
+          title: e.data.title,
+          url: entryUrl(e),
+        })),
+      },
+      {
+        title: 'FAQ Topics',
+        href: `/${currentProject.id}/topics/`,
+        items: entriesForProject(topics, currentProject.id).map((e) => ({
+          title: e.data.title,
+          url: entryUrl(e),
+          external_url: e.data.external_url,
+        })),
+      },
+      {
+        title: 'Archive',
+        href: `/${currentProject.id}/archive/`,
+        items: entriesForProject(archive, currentProject.id).map((e) => ({
+          title: e.data.title,
+          url: entryUrl(e),
+        })),
+      },
+    ]
+  : [];
 ---
 
-{
-  groups.map((group, i) => (
-    <>
-      <nav class="nav__items">
-        <h3 class="nav__title">
-          <a href={group.href}>{group.title}</a>
-        </h3>
-        <ul>
-          {group.items.map((item) => (
-            <li>
-              {item.external_url ? (
-                <a href={item.external_url} target="_blank" rel="noopener">
-                  {item.title}
-                </a>
-              ) : (
-                <a href={item.url} class:list={{ active: item.url === currentPath }}>
-                  {item.title}
-                </a>
-              )}
-            </li>
-          ))}
-        </ul>
-      </nav>
-      {i < groups.length - 1 && <hr class="sidebar-rule" />}
-    </>
-  ))
-}
+<nav class="nav__items">
+  <h3 class="nav__title">Projects</h3>
+  <ul>
+    {projects.map((p) => (
+      <li>
+        <a
+          href={`/${p.id}/`}
+          class:list={{
+            active: currentPath === `/${p.id}/`,
+            'is-expanded': currentProject?.id === p.id,
+          }}
+        >
+          {p.data.name}
+        </a>
+      </li>
+    ))}
+  </ul>
+</nav>
+
+{currentProject && (
+  <div class="sidebar-project">
+    {groups.map((group, i) => (
+      <>
+        <nav class="nav__items">
+          <h3 class="nav__title">
+            <a href={group.href}>{group.title}</a>
+          </h3>
+          <ul>
+            {group.items.map((item) => (
+              <li>
+                {item.external_url ? (
+                  <a href={item.external_url} target="_blank" rel="noopener">
+                    {item.title}
+                  </a>
+                ) : (
+                  <a href={item.url} class:list={{ active: item.url === currentPath }}>
+                    {item.title}
+                  </a>
+                )}
+              </li>
+            ))}
+          </ul>
+        </nav>
+        {i < groups.length - 1 && <hr class="sidebar-rule" />}
+      </>
+    ))}
+  </div>
+)}
+
 <hr class="sidebar-rule" />
 <nav class="nav__items">
   <a href="/about/" class:list={{ active: currentPath === '/about/' }}>

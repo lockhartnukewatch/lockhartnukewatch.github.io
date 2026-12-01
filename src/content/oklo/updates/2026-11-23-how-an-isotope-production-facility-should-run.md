@@ -77,7 +77,7 @@ The positive counterexamples suggest a short, checkable list:
 
 1. The DOE NEPA determination for Groves-2 Forge, and Bruce Power's hot cell licensing and commissioning as the transparency benchmark.
 2. The status of our FOIA requests to the DOE -- still the cleanest path to Groves design documents.
-3. Whether the [Isotope Supply Chain](/updates/2026-11-19-oklo-isotope-supply-chain/) findings hold up as the Lu-177 market develops.
+3. Whether the [Isotope Supply Chain](/oklo/updates/2026-11-19-oklo-isotope-supply-chain/) findings hold up as the Lu-177 market develops.
 
 ## Further reading
 
@@ -94,5 +94,5 @@ The positive counterexamples suggest a short, checkable list:
 - [OPG / Laurentis Energy Partners -- Darlington Target Delivery System isotope production](https://www.opg.com/news-resources/newsroom/our-stories/story/opgs-laurentis-energy-partners-cleared-to-produce-more-life-saving-isotopes/)
 - [ISIS Neutron and Muon Source -- accelerator technology](https://www.isis.stfc.ac.uk/about/technology/accelerator-technology/)
 - [ProGen Search -- Isotope Production Map](https://www.progensearch.com/analysis/isotope-production-map) and [The Lu-177 Capacity Number Nobody Publishes](https://www.progensearch.com/research/articles/lu-177-capacity-number-nobody-publishes)
-- [Oklo -- "Two grams to help build America's isotope supply"](https://oklo.com/blog/two-grams-to-help-build-americas-isotope-supply) and [Oklo's response to our questions](/updates/2026-05-11-our-response-to-oklo/)
+- [Oklo -- "Two grams to help build America's isotope supply"](https://oklo.com/blog/two-grams-to-help-build-americas-isotope-supply) and [Oklo's response to our questions](/oklo/updates/2026-05-11-our-response-to-oklo/)
 - [Actinide -- first startup to enrich uranium, producing HALEU](https://www.actinideinc.com/press/actinide-becomes-first-startup-to-ever-enrich-natural-uranium-to-produce-haleu) and [the regulatory gap reported at ic.work](https://www.ic.work/article/actinide-haleu-enrichment-regulatory-gap)

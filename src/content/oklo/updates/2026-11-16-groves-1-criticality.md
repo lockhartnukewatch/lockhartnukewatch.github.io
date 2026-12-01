@@ -5,7 +5,7 @@ date: 2026-11-16
 
 On August 5, 2026, **Groves-1** — Oklo's Groves Isotope Test Reactor in Lockhart — reached initial criticality. Then, on November 11, the DOE [cleared it for unrestricted operations](https://investor.oklo.com/news/news-details/2026/Oklos-Groves-1-to-Begin-Research-and-Demonstration-Phase-after-being-Cleared-by-U-S--Department-of-Energy-for-Unrestricted-Operations/default.aspx), beginning what Oklo describes as a "research and demonstration phase."
 
-A reactor in active operation is a bigger deal for the community than a reactor in commissioning. The most complete independent accounts of what this clearance means are the American Nuclear Society's [Nuclear News roundup from this week](https://www.ans.org/news/2026-11-16/article-8581/oklo-roundup-groves1-plans-centrus-contract-aurora-concrete/) and [World Nuclear News' coverage of the November 11 clearance](https://www.world-nuclear-news.org/articles/us-test-reactor-cleared-for-operations). We dug further into what's actually in the public record about the site itself. (A companion piece covers the separately announced Groves-2 Forge pilot: [Groves-2 Forge: a Lu-177 pilot — but where, and under what review?](/updates/2026-11-16-oklo-groves-2-forge-lu-177/).)
+A reactor in active operation is a bigger deal for the community than a reactor in commissioning. The most complete independent accounts of what this clearance means are the American Nuclear Society's [Nuclear News roundup from this week](https://www.ans.org/news/2026-11-16/article-8581/oklo-roundup-groves1-plans-centrus-contract-aurora-concrete/) and [World Nuclear News' coverage of the November 11 clearance](https://www.world-nuclear-news.org/articles/us-test-reactor-cleared-for-operations). We dug further into what's actually in the public record about the site itself. (A companion piece covers the separately announced Groves-2 Forge pilot: [Groves-2 Forge: a Lu-177 pilot — but where, and under what review?](/oklo/updates/2026-11-16-oklo-groves-2-forge-lu-177/).)
 
 ## What the DOE's own environmental document says about Groves-1
 
@@ -18,7 +18,7 @@ The DOE NEPA determination for Groves-1 ([CX-271014](https://www.energy.gov/site
 - Water: ~180,000–200,000 gal/yr potable, **~35,000 gal/yr pool makeup**, a **100,000-gallon static firewater tank**
 - Waste: "very small quantities"; **no liquid radioactive sources of concern expected**; contaminated structures shipped to "a commercially operated low-level radioactive waste disposal facility"
 
-Read closely, this document describes a **short-duration, near-zero-power experiment** — not a production plant. It is a categorical exclusion (B5.26) covering *Groves-1 only*, issued for a specific proposed action: fuel possession and operation of that reactor. **Groves-2 is not in it.** The pilot plant Oklo announced on October 13 will need its own DOE authorization and environmental review — and until that document exists, no one, including Oklo's press office, can tell you what the safety basis of Groves-2 actually is. We cover that gap in our [Groves-2 piece](/updates/2026-11-16-oklo-groves-2-forge-lu-177/).
+Read closely, this document describes a **short-duration, near-zero-power experiment** — not a production plant. It is a categorical exclusion (B5.26) covering *Groves-1 only*, issued for a specific proposed action: fuel possession and operation of that reactor. **Groves-2 is not in it.** The pilot plant Oklo announced on October 13 will need its own DOE authorization and environmental review — and until that document exists, no one, including Oklo's press office, can tell you what the safety basis of Groves-2 actually is. We cover that gap in our [Groves-2 piece](/oklo/updates/2026-11-16-oklo-groves-2-forge-lu-177/).
 
 ## The construction record doesn't match the environmental review
 
@@ -26,7 +26,7 @@ The state's [TABS record (TABS2026014595)](https://www.tdlr.texas.gov/TABS/Proje
 
 ## There's still no NRC record for the reactor
 
-Searches of [NRC ADAMS](https://www.nrc.gov/reading-rm/adams) for the Groves *reactor* still yield nothing, for the same reason as in our last update: the pilot-phase reactor runs under **DOE authorization, not NRC licensing**. Our [FOIA requests](/topics/00-foia-requests/) are still the main channel for the missing reactor design documents. That will start to change only if and when the commercial track for Groves-2 begins — the licensing path Oklo is counting on, and the new October NRC rule that makes it more plausible, are covered in our [Groves-2 piece](/updates/2026-11-16-oklo-groves-2-forge-lu-177/).
+Searches of [NRC ADAMS](https://www.nrc.gov/reading-rm/adams) for the Groves *reactor* still yield nothing, for the same reason as in our last update: the pilot-phase reactor runs under **DOE authorization, not NRC licensing**. Our [FOIA requests](/oklo/topics/00-foia-requests/) are still the main channel for the missing reactor design documents. That will start to change only if and when the commercial track for Groves-2 begins — the licensing path Oklo is counting on, and the new October NRC rule that makes it more plausible, are covered in our [Groves-2 piece](/oklo/updates/2026-11-16-oklo-groves-2-forge-lu-177/).
 
 ## What the November 11 clearance means
 
@@ -40,9 +40,9 @@ Not every RPP participant keeps its demonstration reactor — fellow participant
 
 ## First responders: still in the dark
 
-And yet the emergency-planning questions from our [May 11 update](/updates/2026-05-11-our-response-to-oklo/) remain unanswered. [Reporting from The Texas Observer, summarized by Magica](https://magica.com/news/oklo-groves-reactor-emergency-planning-lockhart), notes that Oklo **declined to confirm whether it had conducted local emergency drills or would hold a public safety meeting**. That was about a 100-watt test reactor *in commissioning* — now it's operating with unrestricted clearance.
+And yet the emergency-planning questions from our [May 11 update](/oklo/updates/2026-05-11-our-response-to-oklo/) remain unanswered. [Reporting from The Texas Observer, summarized by Magica](https://magica.com/news/oklo-groves-reactor-emergency-planning-lockhart), notes that Oklo **declined to confirm whether it had conducted local emergency drills or would hold a public safety meeting**. That was about a 100-watt test reactor *in commissioning* — now it's operating with unrestricted clearance.
 
-If the announced Groves-2 Forge pilot ever comes to the same backyard, the hazard picture changes entirely — our [Groves-2 piece](/updates/2026-11-16-oklo-groves-2-forge-lu-177/) covers what a continuously operating irradiation facility plus a hot cell of radioactive chemistry would mean for emergency response.
+If the announced Groves-2 Forge pilot ever comes to the same backyard, the hazard picture changes entirely — our [Groves-2 piece](/oklo/updates/2026-11-16-oklo-groves-2-forge-lu-177/) covers what a continuously operating irradiation facility plus a hot cell of radioactive chemistry would mean for emergency response.
 
 - What is the radiological emergency response plan, and who has it?
 - Has the fire department been trained — and with what equipment?

@@ -46,7 +46,7 @@ Groves-2 Forge is supposed to be the machine that turns that feedstock into prod
 
 The numbers Oklo has published point at a high-flux production reactor:
 
-- Groves-1, the test reactor Oklo has operated, was capped at **100 watts** by its DOE determination, with an operating phase of ~100 hours ([Groves-1 piece](/updates/2026-11-16-groves-1-criticality/)).
+- Groves-1, the test reactor Oklo has operated, was capped at **100 watts** by its DOE determination, with an operating phase of ~100 hours ([Groves-1 piece](/oklo/updates/2026-11-16-groves-1-criticality/)).
 - At FRM-II-like flux, 100 mg of enriched Yb-176 → ~94 GBq of NCA Lu-177 per cycle. Groves-2's disclosed feedstock is two grams -- roughly **1.5 TBq (~40 Ci) per cycle, a few hundred patient doses**.
  - Commercial NCA Lu-177 production runs on **kilograms of enriched Yb-176 per year**. Two grams is pilot quantity. [**The Lu-177 Capacity Number Nobody Publishes**](https://www.progensearch.com/research/articles/lu-177-capacity-number-nobody-publishes) -- ProGen Search's Aug. 2026 analysis reports that TMC Group produced **more than two kilograms of elemental Yb-176 in 2025**, and its mass-to-clinical-output bridge implies the commercial feedstock scale is on the order of **kilograms per year**.
 - Groves-2's reactor in Oklo's own [Fall 2026 Groves teach-in deck](https://s203.q4cdn.com/103172959/files/doc_presentations/2026/Sep/30/Fall-2026-Groves-Teach-in-vF.pdf) is still marked **"WORKING DRAFT"**, describes a "compact" reactor, "multiple reactors per facility," and 100% capacity allocated to isotope production.

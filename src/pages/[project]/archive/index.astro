@@ -1,0 +1,60 @@
+---
+// Archive index for one project (/oklo/archive/): earlier analysis and
+// background reading that isn't tied to a date. The intro copy is
+// project-specific (the current archive is Oklo's earlier VIPR-based
+// analysis); other projects get a generic line until they have their own.
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { entryUrl } from '../../../lib/collections';
+import { formatDate } from '../../../lib/format';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((project) => ({
+    params: { project: project.id },
+    props: { project },
+  }));
+}
+
+const { project } = Astro.props;
+const archive = (await getCollection('archive'))
+  .filter((e) => e.id.startsWith(`${project.id}/`))
+  .sort((a, b) => a.id.localeCompare(b.id));
+---
+
+<BaseLayout title={`Archive — ${project.data.name}`} description={project.data.description}>
+  <article>
+    <h1>Archive</h1>
+    {project.id === 'oklo' ? (
+      <>
+        <p>
+          Earlier VIPR-based analysis before
+          <a href="/oklo/updates/2026-05-25-oklo-latest-groves-press-release/"
+            >Oklo disclosed that Groves is not a VIPR facility (yet)</a
+          >.
+        </p>
+        <p>
+          They may still be useful -- we still don't know what Oklo will do with
+          Groves long-term, and this may be useful to other communities who
+          <em>are</em> getting a VIPR. They are also an important warning for
+          Lockhart: if Oklo ever expands operations into isotope production,
+          these are the kinds of risks Oklo has already disclosed to the NRC.
+        </p>
+      </>
+    ) : (
+      <p>
+        Earlier analysis and background reading for {project.data.name}.
+      </p>
+    )}
+    <ul class="archive-list">
+      {archive.map((entry) => (
+        <li>
+          <a href={entryUrl(entry)}>{entry.data.title}</a>
+          {entry.data.date && (
+            <span class="date">— {formatDate(entry.data.date)}</span>
+          )}
+        </li>
+      ))}
+    </ul>
+  </article>
+</BaseLayout>

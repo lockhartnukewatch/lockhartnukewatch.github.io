@@ -1,0 +1,26 @@
+---
+// Updates summary page for one project (/oklo/updates/): the same feed as
+// the project's landing page, so the sidebar's "Updates" heading has a
+// section index like FAQ Topics and Archive.
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import UpdateFeed from '../../../components/UpdateFeed.astro';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((project) => ({
+    params: { project: project.id },
+    props: { project },
+  }));
+}
+
+const { project } = Astro.props;
+---
+
+<BaseLayout title={`Updates — ${project.data.name}`} description={project.data.description}>
+  <h1>Updates</h1>
+  <p>
+    News and analysis about {project.data.name}.
+  </p>
+  <UpdateFeed project={project.id} />
+</BaseLayout>

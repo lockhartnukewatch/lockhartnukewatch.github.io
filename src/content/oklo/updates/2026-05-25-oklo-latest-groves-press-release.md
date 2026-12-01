@@ -5,7 +5,7 @@ date: 2026-05-25
 
 Oklo released a [Texas fact sheet](/assets/pdf/Oklo-Texas-Q-A.pdf) in response to questions Lockhart Nuke Watch asked about the Preliminary Documented Safety Analysis (PDSA) for the Groves site Oklo is building in Lockhart.
 
-The most significant takeaway: Oklo confirms that Groves will not be a [VIPR reactor](https://www.trtr.org/wp-content/uploads/2023/06/4-Eiden-Overview-of-the-Versatile-Isotope-Production-Reactor-VIPR.pdf). So the prior analysis on this site, which was based on VIPR (the best guess available from public open sources at the time) is not _immediately_ applicable to Groves. That analysis is still [archived](/archive). It may be useful to other communities who _are_ getting a VIPR.
+The most significant takeaway: Oklo confirms that Groves will not be a [VIPR reactor](https://www.trtr.org/wp-content/uploads/2023/06/4-Eiden-Overview-of-the-Versatile-Isotope-Production-Reactor-VIPR.pdf). So the prior analysis on this site, which was based on VIPR (the best guess available from public open sources at the time) is not _immediately_ applicable to Groves. That analysis is still [archived](/oklo/archive/). It may be useful to other communities who _are_ getting a VIPR.
 
 So if Groves isn't a VIPR... what exactly is it?
 

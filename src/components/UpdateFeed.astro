@@ -1,11 +1,19 @@
 ---
-// All updates, newest first, each with its date as a small subheading over
-// the title link. Shared by the home page and /updates/.
+// Updates feed, newest first, each with its date as a small subheading over
+// the title link. The optional `project` prop scopes the feed to one
+// project's updates; without it, updates across all projects. Shared by the
+// landing page, /updates/ twin pages, and project landing pages.
 import { getCollection } from 'astro:content';
+import { entryUrl } from '../lib/collections';
 import { formatDate } from '../lib/format';
 
+interface Props {
+  project?: string;
+}
+const { project } = Astro.props;
 const updates = (await getCollection('updates'))
   .filter((e) => !e.data.draft)
+  .filter((e) => (project ? e.id.startsWith(`${project}/`) : true))
   .sort(
   (a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0),
 );
@@ -18,7 +26,7 @@ const updates = (await getCollection('updates'))
         <p class="update-entry__date">{formatDate(e.data.date)}</p>
       )}
       <h2 class="update-entry__title">
-        <a href={`/updates/${e.id}/`}>{e.data.title}</a>
+        <a href={entryUrl(e)}>{e.data.title}</a>
       </h2>
     </article>
   ))}

@@ -1,0 +1,38 @@
+---
+// One archive entry under a project (/oklo/archive/<slug>/). The entry id is
+// <project>/archive/<slug>, so the route params come straight off the id.
+// The "banner" callout is Oklo-specific context (the current archive is the
+// earlier VIPR-based analysis); other projects' archive entries render
+// without it until they have their own.
+import { getCollection, render } from 'astro:content';
+import Article from '../../../components/Article.astro';
+import { excerpt } from '../../../lib/meta';
+import { resolveEntryId } from '../../../lib/collections';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('archive');
+  return entries.map((entry) => {
+    const { project, slug } = resolveEntryId(entry.id);
+    return { params: { project, slug }, props: { entry } };
+  });
+}
+
+const { entry } = Astro.props;
+const { project } = resolveEntryId(entry.id);
+const { Content } = await render(entry);
+---
+
+<Article
+  title={entry.data.title}
+  description={entry.data.description ?? (excerpt(entry.body) || undefined)}
+>
+  <!-- Keep the inline <a> on the same source line as its text (JSX whitespace stripping). -->
+  {project === 'oklo' && (
+    <div slot="banner" class="callout">
+      <p>
+        <strong>Context:</strong> This article is from the earlier VIPR-based analysis. It assumed — based on the open sources available at the time — that Groves would be a VIPR reactor. Oklo has since disclosed that <a href="/oklo/updates/2026-05-25-oklo-latest-groves-press-release/">Groves is not a VIPR facility (yet)</a>. We keep this archive as an important warning for Lockhart: if Oklo ever expands operations into isotope production, these are the kinds of risks Oklo has already disclosed to the NRC.
+      </p>
+    </div>
+  )}
+  <Content />
+</Article>

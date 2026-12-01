@@ -6,6 +6,7 @@
 // it (same as before).
 import rss from '@astrojs/rss';
 import { getCollection } from 'astro:content';
+import { entryUrl } from '../lib/collections';
 
 export async function GET(context) {
   const updates = (await getCollection('updates'))
@@ -17,12 +18,12 @@ export async function GET(context) {
   return rss({
     title: 'Lockhart Nuke Watch',
     description:
-      '"Lockhart Nuke Watch" was started to try and gather information about the Groves Isotope nuclear reactor being built in Lockhart, Texas by Oklo. Find us at on Facebook at https://www.facebook.com/groups/987252890512778.',
+      'Lockhart Nuke Watch tracks the nuclear projects being built in the Lockhart, Texas area — starting with the Groves Isotope nuclear reactor being built by Oklo. Find us on Facebook at https://www.facebook.com/groups/987252890512778.',
     site: context.site,
     items: updates.map((entry) => ({
       title: entry.data.title,
       pubDate: entry.data.date,
-      link: `/updates/${entry.id}/`,
+      link: entryUrl(entry),
       content: entry.body,
     })),
   });

@@ -1,22 +1,40 @@
 ---
-// Landing page: all updates, newest first, date as a small subheading over
-// each title link. The old index.markdown intro now lives on the About page
-// ("About this project"); navigation is all in the sidebar.
-// (The sidebar used to hide its "Updates" group here to avoid duplicating
-// the list in the main content, but the user found that inconsistent, so
-// it now shows on every page.)
+// Landing page: the site's front door now that it tracks more than one
+// project. Site mission, one card per project (dive into that project's
+// updates, FAQ topics, and archive), and the latest updates across all
+// projects. The per-project feed moved to the project landing page.
+import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import UpdateFeed from '../components/UpdateFeed.astro';
+
+const projects = (await getCollection('projects')).sort((a, b) =>
+  a.id.localeCompare(b.id),
+);
 ---
 
 <BaseLayout
-  description="News and analysis about Oklo's Groves Isotope Test Reactor in Lockhart, Texas: DOE environmental documents, NRC filings, criticality and operations milestones, and what they actually say."
+  description="Lockhart Nuke Watch tracks the nuclear projects being built in the Lockhart, Texas area — starting with Oklo's Groves isotope production reactor: what they are, what the regulators have approved, and the questions the public should be asking."
 >
-  <h1>Updates</h1>
+  <h1>Nuclear projects near Lockhart</h1>
   <p>
-    News and analysis about Oklo's Groves radioactive isotope production
-    reactor in Lockhart, Texas. FAQ topics and the earlier VIPR-based archive
-    are in the sidebar.
+    "Lockhart Nuke Watch" gathers plain-language information about the
+    nuclear projects being built in the Lockhart, Texas area. Pick a project
+    to dive in; each one has its own updates, FAQ topics, and archive.
   </p>
+  <ul class="project-cards">
+    {projects.map((p) => (
+      <li class="project-card">
+        <h2>
+          <a href={`/${p.id}/`}>{p.data.name}</a>
+        </h2>
+        <p>{p.data.description}</p>
+      </li>
+    ))}
+  </ul>
+  <p>
+    A new nuclear project is coming to the area. When there is something to
+    dig into, it will get its own page here.
+  </p>
+  <h2>Latest updates</h2>
   <UpdateFeed />
 </BaseLayout>

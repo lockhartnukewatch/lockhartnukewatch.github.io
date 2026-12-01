@@ -1,19 +1,21 @@
 ---
-// Port of about.markdown (body inlined as HTML; the page has no dynamic
-// data). Note: this body was previously passed to `render()` as a raw
-// markdown string, but this Astro version's render() only accepts content
-// entries, so the page silently rendered empty. Hand-written HTML avoids
-// the question. The old index.markdown intro (mission statement) moved here
-// as "About this project" when the home page became the update feed.
+// Port of about.markdown (body inlined as HTML). Now site-level "About this
+// site": the origin story, the fast-tracking context, a Projects section
+// with a link per tracked project, contact, and the author blurb. The
+// Groves-specific "About this project" paragraphs moved to the Oklo project
+// landing page (src/content/projects/oklo.md) when the site went
+// project-oriented.
 // NOTE: Astro compiles page markup like JSX, where whitespace containing a
 // newline is STRIPPED. Keep inline <a> tags on the same source line as their
 // surrounding text, or the space between text and link disappears in the
 // output.
 
+import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
-const OKLO_NEWSROOM_URL =
-  'https://oklo.com/newsroom/news-details/2026/Oklos-Atomic-Alchemy-Announces-U-S--Department-of-Energy-Approval-for-Nuclear-Safety-Design-Agreement-of-its-Groves-Isotopes-Test-Reactor/default.aspx';
+const projects = (await getCollection('projects')).sort((a, b) =>
+  a.id.localeCompare(b.id),
+);
 const NPR_URL = 'https://www.npr.org/2026/01/28/nx-s1-5677187/nuclear-safety-rules-rewritten-trump';
 const FACEBOOK_URL = 'https://www.facebook.com/groups/987252890512778';
 const CONTACT_EMAIL = 'contact@lockhartnuke.watch';
@@ -21,44 +23,44 @@ const CONTACT_EMAIL = 'contact@lockhartnuke.watch';
 
 <BaseLayout
   title="About"
-  description="What Lockhart Nuke Watch is, why it exists, the sources it relies on (DOE, NRC, Oklo disclosures), and how to get in touch or follow along."
+  description="What Lockhart Nuke Watch is, why it exists, the nuclear projects it tracks, and how to get in touch or follow along."
 >
   <article>
     <h1>About</h1>
-    <h2>About this project</h2>
+    <h2>About this site</h2>
     <p>
       "Lockhart Nuke Watch" was started to try and gather information about
       the Groves Isotope nuclear reactor being built in Lockhart, Texas by
-      Oklo.
+      Oklo. As nuclear projects have continued to appear in our area, the
+      site has grown to track them all -- pick a project below to dive in.
     </p>
     <p>
-      The <a href={OKLO_NEWSROOM_URL} target="_blank" rel="noopener">Groves radioactive isotope facility being built by Oklo in Lockhart, Texas</a> has received very little publicity until now. When starting this research, the only available materials were slick press releases and almost impenetrable regulatory documents.
-    </p>
-    <p>
-      This site seeks to correct that and raise awareness of a consequential
-      decision that is being made for the people and living creatures of
-      Lockhart, Texas and the surrounding Central Texas area, whether they
-      are aware or not.
+      This site seeks to correct the dearth of publicity and raise awareness
+      of consequential decisions that are being made for the people and
+      living creatures of Lockhart, Texas and the surrounding Central Texas
+      area, whether they are aware or not.
     </p>
     <p>
       Projects like Groves are being fast tracked <a href={NPR_URL} target="_blank" rel="noopener">under sweeping changes made to nuclear safety directives under the Trump administration</a> starting in 2025. This is not a political issue, but a safety issue. Read the previous link, review the changes in the wording, the side-by-side before and after changes. Ask yourself why the language has been so softened and compromised.
     </p>
     <p>
       Keep these changes in mind when reviewing the questions and their
-      researched context below. Operating a nuclear reactor, even a small
-      one, is a serious undertaking that demands transparency and
-      accountability to the lives of the people depending on its responsible
-      design and stewardship.
+      researched context on each project page. Operating a nuclear reactor,
+      even a small one, is a serious undertaking that demands transparency
+      and accountability to the lives of the people depending on its
+      responsible design and stewardship.
     </p>
+    <h2>Projects</h2>
+    <ul class="project-list">
+      {projects.map((p) => (
+        <li>
+          <a href={`/${p.id}/`}>{p.data.name}</a> -- {p.data.description}
+        </li>
+      ))}
+    </ul>
     <p>
-      There are many questions about this project, based on research
-      conducted in pursuit of what that should look like, and how to even
-      know how to ask for it. So many, that they are grouped according to
-      topic in the sidebar.
-    </p>
-    <p>
-      As a central Texans, these are the kinds of questions we should be
-      asking, for our future, our children and grandchildren's futures.
+      A new nuclear project is coming to the area. When there is something to
+      dig into, it will get its own page here.
     </p>
     <h2>Contact</h2>
     <p>

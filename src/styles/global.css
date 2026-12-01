@@ -240,12 +240,56 @@ pre {
   margin: 0.4em 0;
 }
 
+/* Project list (About page: simple link + one-line summary items) -------- */
+
+.project-list {
+  margin: 0.8em 0;
+  padding-left: 1.5em;
+}
+
+.project-list li {
+  margin: 0.5em 0;
+}
+
+/* Project cards (landing page: one card per tracked project) ------------- */
+
+.project-cards {
+  list-style: none;
+  margin: 1.2em 0;
+  padding: 0;
+}
+
+.project-cards .project-card {
+  margin: 0 0 1.2em;
+  padding: 1em 1.3em;
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--link);
+  border-radius: 6px;
+}
+
+.project-card h2 {
+  margin: 0 0 0.4em;
+  font-size: 1.3em;
+}
+
+.project-card p {
+  margin: 0;
+}
+
 /* Sidebar dividers + the standalone About link --------------------------- */
 
 .sidebar-rule {
   margin: 1em 0;
   border: 0;
   border-top: 1px solid #eee;
+}
+
+/* Sidebar: the current project's sections expand below its link, indented
+   under a left rule so the nesting is visible. */
+.sidebar-project {
+  margin-left: 0.75em;
+  padding-left: 0.9em;
+  border-left: 2px solid var(--rule);
 }
 
 /* 404 page (inline styles from the old 404.html) ------------------------- */

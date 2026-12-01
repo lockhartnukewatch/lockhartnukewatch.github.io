@@ -1,0 +1,27 @@
+---
+// Project landing page (/oklo/, future /<slug>/): the project's intro
+// (markdown body of its src/content/projects/<slug>.md entry), then that
+// project's update feed. getStaticPaths is driven by the projects
+// collection, so adding a project file automatically gets it a landing page.
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import UpdateFeed from '../components/UpdateFeed.astro';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((entry) => ({
+    params: { project: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<BaseLayout title={entry.data.name} description={entry.data.description}>
+  <h1>{entry.data.name}</h1>
+  <Content />
+  <h2>Updates</h2>
+  <UpdateFeed project={entry.id} />
+</BaseLayout>

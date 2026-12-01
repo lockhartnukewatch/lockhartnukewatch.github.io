@@ -1,0 +1,35 @@
+---
+// FAQ topics index for one project (/oklo/topics/): the section page behind
+// the sidebar's "FAQ Topics" heading (the sidebar itself is the main entry
+// point to topics).
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { entryUrl } from '../../../lib/collections';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects');
+  return projects.map((project) => ({
+    params: { project: project.id },
+    props: { project },
+  }));
+}
+
+const { project } = Astro.props;
+const topics = (await getCollection('topics'))
+  .filter((e) => e.id.startsWith(`${project.id}/`))
+  .sort((a, b) => a.id.localeCompare(b.id));
+---
+
+<BaseLayout title={`FAQ Topics — ${project.data.name}`} description={project.data.description}>
+  <h1>FAQ Topics</h1>
+  <p>
+    Questions we should be asking about {project.data.name}, grouped by topic.
+  </p>
+  <ul class="topic-list">
+    {topics.map((e) => (
+      <li>
+        <a href={entryUrl(e)}>{e.data.title}</a>
+      </li>
+    ))}
+  </ul>
+</BaseLayout>

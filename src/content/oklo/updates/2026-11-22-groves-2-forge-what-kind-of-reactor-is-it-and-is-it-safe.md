@@ -3,7 +3,7 @@ title: "Groves-2 Forge: What Kind of Reactor Is It, and Is It Safe?"
 date: 2026-11-22
 ---
 
-Our [Isotope Supply Chain](/updates/2026-11-19-oklo-isotope-supply-chain/) article highlights the real energy constraints for Oklo's plans to scale up production of Lu-177: the high-flux reactor Oklo plans to build and operate at Groves-2 Forge.
+Our [Isotope Supply Chain](/oklo/updates/2026-11-19-oklo-isotope-supply-chain/) article highlights the real energy constraints for Oklo's plans to scale up production of Lu-177: the high-flux reactor Oklo plans to build and operate at Groves-2 Forge.
 
 What kind of reactor will this be, exactly? What are the risk factors for such a reactor? And what safety concerns follow -- especially now that the regulatory framework under which a facility like Groves-2 Forge would operate is itself moving faster than the public conversation about it.
 
@@ -13,7 +13,7 @@ Oklo has not disclosed the power of the reactor that will irradiate the feedstoc
 
 **The production rate scales directly with neutron flux.** The Yb-176(n,γ) reaction has a small thermal capture cross section (about 3.1 barns), so the only way to make useful quantities is to push a very large number of neutrons through the target. Per a 2021 *European Journal of Nuclear Medicine and Molecular Imaging* review, current Lu-177 production runs in reactors with high neutron flux -- FRM-II (20 MW), HFR (Netherlands), BR2 (Belgium), MURR (10 MW), and others ([Oklo](https://oklo.com/blog/two-grams-to-help-build-americas-isotope-supply); [European Journal of Nuclear Medicine and Molecular Imaging](https://pmc.ncbi.nlm.nih.gov/articles/PMC4463871/)). The best-documented case of Oklo's exact route is FRM-II, where a 100 mg target of 99.7%-enriched Yb-176 produced up to ~94 GBq of no-carrier-added ([NCA](https://pmc.ncbi.nlm.nih.gov/articles/PMC4463871/)) Lu-177 over a 14-day cycle, and targets up to 150 mg produced up to **120 GBq (~3.2 Ci) per cycle** -- enough for a few hundred patient doses.
 
-For context, as detailed in our [Isotope Supply Chain](/updates/2026-11-19-oklo-isotope-supply-chain/) article: Groves-1, the test reactor Oklo has operated, was capped at **100 watts** by its DOE determination, with an operating phase of ~100 hours. At FRM-II-like flux, that is roughly five orders of magnitude below the flux band where this chemistry produces anything useful. Groves-2, the isotope production and processing pilot, is therefore expected to contain a reactor at least two to five orders of magnitude larger than Groves-1 -- a megawatt-class, high-flux machine, more like a small research reactor than a scaled-up test reactor.
+For context, as detailed in our [Isotope Supply Chain](/oklo/updates/2026-11-19-oklo-isotope-supply-chain/) article: Groves-1, the test reactor Oklo has operated, was capped at **100 watts** by its DOE determination, with an operating phase of ~100 hours. At FRM-II-like flux, that is roughly five orders of magnitude below the flux band where this chemistry produces anything useful. Groves-2, the isotope production and processing pilot, is therefore expected to contain a reactor at least two to five orders of magnitude larger than Groves-1 -- a megawatt-class, high-flux machine, more like a small research reactor than a scaled-up test reactor.
 
 ## Risk factors and safety concerns
 
@@ -22,7 +22,7 @@ A reactor of that scale -- a high-flux production reactor in the 10–20 MW clas
 - **Neutron flux and activation.** High-flux irradiation drives activation of the reactor structure and the target itself; shielding, dose monitoring, and radiation protection become central design drivers.
 - **Decay heat and cooling.** A production reactor running multi-day irradiation cycles must remove decay heat and provide reliable cooling -- questions tied to the undisclosed thermal power of the Forge reactor.
 - **Criticality safety.** High-flux campaigns with kilogram-scale enriched targets require careful reactivity management.
-- **Tritium in the coolant.** Any pool-type reactor produces trace activation in its water, including tritium -- discussed in our [tritium archive](/archive/20-waste-tritium/).
+- **Tritium in the coolant.** Any pool-type reactor produces trace activation in its water, including tritium -- discussed in our [tritium archive](/oklo/archive/20-waste-tritium/).
 - **Fission products and waste.** The by-products of the fission reaction used to irradiate the isotope materials, and the used fuel that remains in the reactor system until relocation, are the material of greatest concern at a facility like Groves-2 Forge.
 
 ### The nuclear safety rules are being rewritten

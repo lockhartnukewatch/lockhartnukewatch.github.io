@@ -18,7 +18,7 @@ This is required in the design, but it is not clear how this is done, what proce
 
 ## Where does it go once removed? How is it transported?
 
-We might assume from [Oklo's recent response](/updates/2026-05-11-our-response-to-oklo/) that tritium is held onsite until it can be securely and safely transported to a waste facility. 
+We might assume from [Oklo's recent response](/oklo/updates/2026-05-11-our-response-to-oklo/) that tritium is held onsite until it can be securely and safely transported to a waste facility. 
 
 ## How are heavy water leaks managed and cleaned up?
 

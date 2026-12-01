@@ -17,19 +17,37 @@ const docSchema = z.object({
   draft: z.boolean().default(false),
 });
 
+// One entry per tracked nuclear project. The file name is the project's URL
+// slug (e.g. oklo.md → /oklo/); the markdown body is the project's intro,
+// rendered on its landing page. Adding a new project is adding a file here
+// plus a src/content/<slug>/ directory with updates/topics/archive.
+const projects = defineCollection({
+  loader: glob({ pattern: '*.md', base: './src/content/projects' }),
+  schema: z.object({
+    // Display name for the landing page cards, sidebar, and <h1>.
+    name: z.string(),
+    // One-line summary for the landing page cards and <meta> description.
+    description: z.string().max(300),
+  }),
+});
+
+// Per-project section collections. Each entry's id is `<project>/<section>/<slug>`
+// (e.g. oklo/updates/2026-05-08-did-anyone-ask), which maps 1:1 onto the URL
+// scheme /<project>/<section>/<slug>/. The glob spans all projects so adding
+// a project's content directory registers its entries automatically.
 const updates = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/updates' }),
+  loader: glob({ pattern: '**/updates/**/*.md', base: './src/content' }),
   schema: docSchema,
 });
 
 const topics = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/topics' }),
+  loader: glob({ pattern: '**/topics/**/*.md', base: './src/content' }),
   schema: docSchema,
 });
 
 const archive = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/archive' }),
+  loader: glob({ pattern: '**/archive/**/*.md', base: './src/content' }),
   schema: docSchema,
 });
 
-export const collections = { updates, topics, archive };
+export const collections = { projects, updates, topics, archive };

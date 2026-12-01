@@ -21,12 +21,12 @@ application with its own review.
 
 The NRC [accepted the application for
 docketing on November 19, 2026](/last-energy/updates/) and has given a
-review schedule: draft safety evaluation report and draft
-environmental impact statement by **September 2027**, a final
-SER/EIS and a decision on the LWA by **December 2027**. A Federal
-Register notice of receipt was published November 5 (Docket No.
-99902140); the docketing notice with hearing and intervention
-deadlines is expected imminently (see updates).
+review schedule: draft safety evaluation report and draft environmental
+review document by **September 2027**, final SER/EIS in **December
+2027**, and a decision on the LWA in **January 2028**. A Federal
+Register notice of receipt was published November 5 (91 FR 69895);
+the docketing notice with hearing and intervention deadlines is expected
+imminently (see updates).
 
 ## What the company says it is building
 
@@ -52,9 +52,8 @@ deadlines is expected imminently (see updates).
   EIS.
 - The application's **cost estimate is redacted** as proprietary, as are
   its financial statements.
-- The application is **Docket No. [99902140](https://www.federalregister.gov/documents/2026-11-05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization)**; the
-  acceptance letter is not yet in ADAMS. We're watching the Federal
-  Register and nrc.gov for the docketing notice and hearing dates.
+- The application is **docket 05000621** ([acceptance letter](/assets/pdf/last-energy-2026-11-19-nrc-acceptance-letter.pdf),
+  [FR notice of receipt](https://www.federalregister.gov/documents/2026-11-05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization)). We're watching the Federal Register and nrc.gov for the docketing notice and hearing dates.
 - The exact reactor footprint on the 44-acre site is withheld as
   proprietary.
 

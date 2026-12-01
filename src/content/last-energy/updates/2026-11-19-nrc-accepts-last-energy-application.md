@@ -12,16 +12,15 @@ Per the NRC Region IV liaison's acceptance letter of **November 19, 2026**, the 
 | **November 5, 2026** | Federal Register *notice of receipt* (done — see below) |
 | **~December 2026** | Federal Register notice of docketing + public hearing announcements |
 | **Local, TBD** | Mandatory public hearing (contested hearing possible) |
-| **September 2027** | Draft safety evaluation report + draft environmental impact statement |
-| **December 2027** | Final SER/EIS + NRC decision on the LWA |
+| **September 2027** | Draft safety evaluation report + draft environmental review document |
+| **December 2027** | Final SER + final environmental review document |
+| **January 2028** | Final NRC decision on the LWA |
 
 The NRC also says a project-specific website will come "soon."
 
-**Updated December 1, 2026:** the docket number and the Federal Register notice of receipt are now public. The application is **Docket No. [99902140](https://www.federalregister.gov/documents/2026-11-05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization)** (regulations.gov docket ID [NRC-2026-5116](https://www.regulations.gov/docket/NRC-2026-5116/document)). The [notice of receipt](https://www.federalregister.gov/documents/2026-11-05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization) (91 FR 69895, Nov. 5, 2026) confirms the NRC "has received" Part One of the two-part application and describes the requested LWA work — "subsurface preparation, grout backfill, installation of a steel liner, and driving of steel H-piles" — for the **PWR-20** reactor at the "Caldwell Site" in Caldwell County. It names NRC staff contacts (Zeinab Farahmandfar and Allen Fetter, Office of Advanced Reactors) and points to an NRC project page that, as of this writing, is [not yet live](https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/preapplication-activities/last-energy).
+**Updated December 1, 2026:** the docket number, the acceptance letter, and the Federal Register notice of receipt are now public, and we have posted [a copy of the acceptance letter](/assets/pdf/last-energy-2026-11-19-nrc-acceptance-letter.pdf) alongside the [application itself](https://www.nrc.gov/docs/ML2629/ML26294A162.html). The docket number assigned to the application is **05000621** (the Federal Register notice carries docket ID [NRC-2026-5116](https://www.regulations.gov/docket/NRC-2026-5116/document)). The [notice of receipt](https://www.federalregister.gov/documents/2026-11-05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization) (91 FR 69895, Nov. 5, 2026) confirms the NRC "has received" Part One of the two-part application and describes the requested LWA work — "subsurface preparation, grout backfill, installation of a steel liner, and driving of steel H-piles" — for the **PWR-20** reactor at the "Caldwell Site" in Caldwell County. It points to an NRC project page that, as of this writing, is [not yet live](https://www.nrc.gov/reactors/new-reactors/advanced/who-were-working-with/preapplication-activities/last-energy).
 
-The notice of receipt is not the docketing decision: the NRC says "subsequent Federal Register notices will address the acceptability of the tendered application for docketing and opportunities for participation of the public." That is the notice to watch — it will carry the hearing dates and the deadline to intervene.
-
-The acceptance letter itself is not yet in [ADAMS](https://www.nrc.gov/reading-rm/adams); we will add a copy here when it becomes available.
+Two more details from the letter are worth noting. First, the NRC has set a **fixed fee cap of $931,000** for its review of the LWA application (10 CFR 170.33) — a useful benchmark for the scale of the work the staff expects to do. Second, the staff says the application is missing information it needs: **supplemental site characterization and foundation design information for the pile foundation and excavation stability, plus a cultural and historical resources survey**, all due from Last Energy **no later than May 31, 2027** — with the environmental review schedule contingent on it. The letter names Zeinab Farahmandfar (lead project manager), Allen Fetter (senior project manager), and Bill Burris (environmental project manager) as NRC contacts.
 
 ## What the application actually asks for
 
@@ -37,7 +36,7 @@ That said, the shape of the review is already visible from the filing, and a few
 
 ### The pace is fast by any measure
 
-Filed October 20, accepted November 19 — 30 days — with a final LWA decision promised by **December 2027**: roughly fourteen months from filing to a decision that would put permanent foundation work on the ground. For context, a conventional construction permit with a full EIS and contested hearing has historically taken several years.
+Filed October 20, accepted November 19 — 30 days — with the final LWA decision due **January 2028**: roughly fifteen months from filing to a decision that would put permanent foundation work on the ground. For context, a conventional construction permit with a full EIS and contested hearing has historically taken several years.
 
 The fast track is deliberate. The company's LWA is treated as a "qualifying advanced nuclear reactor application" under 10 CFR 170.3, which reduces its licensing fees. And in April 2026 the NRC [proposed a wholly new "Part 57" licensing framework](https://www.nrc.gov/about-nrc/news-releases/2026/nrc-proposes-new-licensing-framework-accelerate-safe-high-volume-deployment-microreactors) under Executive Order 14300 and the ADVANCE Act — including fleet licensing of identical reactors, streamlined environmental reviews, and a "pathway for limited construction prior to receiving an NRC permit," projecting construction-permit timelines of 6–12 months and industry savings of $3.76–$11.84 billion. Last Energy's LWA request is that framework in embryo: limited construction, before any permit, on a fast clock.
 
@@ -48,7 +47,7 @@ As we [noted for Groves](/oklo/updates/2026-11-22-groves-2-forge-what-kind-of-re
 Reading the application itself (all seven documents are in [ADAMS](https://www.nrc.gov/docs/ML2629/ML26294A162.html)), a few things are notable about how thin the foundation of this case is:
 
 - **Seismic basis is screening only.** The filing relies on the USGS 2023 national seismic hazard model (a 2% in 50-year "Class E" peak ground acceleration of ~0.042 g for the site). Site-specific seismic analysis is explicitly deferred to Part Two — meaning the permanent foundation piles would be designed on national-model numbers.
-- **Geotechnical data is minimal.** Two borings, drilled August 22, 2026, to roughly 150 ft, are all that exists in the file; no groundwater was observed to 80 ft (BH-1) or 70 ft (BH-2). Supplemental borings are "promised before SER completion" — i.e., after the LWA decision would have been made.
+- **Geotechnical data is minimal.** Two borings, drilled August 22, 2026, to roughly 150 ft, are all that exists in the file; no groundwater was observed to 80 ft (BH-1) or 70 ft (BH-2). The acceptance letter concedes that supplemental site characterization and foundation design information is *needed to fully evaluate the pile foundation and excavation stability* — Last Energy has until **May 2027** to provide it, months before the September 2027 draft SER.
 - **Costs and financials are redacted.** The cost estimate in the application is blanked out (proprietary), and the company's 2025 financial statements were submitted nonpublic.
 - **The offtaker is unknown.** Nothing in the application says who will buy the 20 MWe of power. Given the company's explicit data-center business model — its 30-reactor, 600 MWe Haskell County project was announced "to serve American data center customers" — the Part Two application and EIS are where the interconnection and customer details should finally appear.
 - **The floodplain is on site.** A small part of the southwest corner of the 44-acre property lies in the mapped 100-year floodplain of the Dry Branch watershed. The application says it will not be disturbed — but the reactor's exact footprint is withheld as proprietary, so we cannot yet see where the vault and piles will sit relative to it.
@@ -56,8 +55,8 @@ Reading the application itself (all seven documents are in [ADAMS](https://www.n
 
 ## What we're watching
 
-1. **The Federal Register docketing notice** (expected ~December 2026) for Docket No. 99902140 — it will carry the hearing dates and the intervention deadlines. We're watching federalregister.gov and nrc.gov automatically.
-2. **The acceptance letter itself** — when it is posted to ADAMS.
+1. **The Federal Register docketing notice** (expected ~December 2026) for docket 05000621 — it will carry the hearing dates and the intervention deadlines. We're watching federalregister.gov and nrc.gov automatically.
+2. **The supplemental filings due May 31, 2027** — site characterization, foundation design, and the cultural/historical resources survey.
 3. **The NRC project page** (linked above), which the notice of receipt says should be live, and the notice of the mandatory local public hearing.
 4. **Part Two and the EIS** — the offtaker, interconnection, site-specific seismic, and supplemental geotechnical data.
 5. **The land records** on 439 Mary Lane and **ERCOT's interconnection queue** — more on those to come.

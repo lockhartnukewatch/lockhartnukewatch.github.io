@@ -57,6 +57,17 @@ imminently (see updates).
 - The exact reactor footprint on the 44-acre site is withheld as
   proprietary.
 
+## Who owns the land
+
+Per the 2026 certified tax roll (as of July 31, 2026), the 94.95 acres
+under the proposed reactor site are still owned by **Russell L.
+Strandtmann of Juneau, Alaska** — not by Last Energy — and the entire
+tract was listed in December 2025 at **$3,323,250**. It has been
+**under contract since about November 2026**, with no buyer disclosed.
+Last Energy's own filing says the land is "controlled by" the company.
+We wrote up the full chain — the parcels, the 2019 deed, the family,
+and the listing — in [Who Owns the Land?](/last-energy/topics/01-property-sale-and-ownership/).
+
 ## Worth knowing
 
 - Last Energy was founded in 2020 as a spin-out of the Energy Impact

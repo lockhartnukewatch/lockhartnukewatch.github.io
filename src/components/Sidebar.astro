@@ -79,40 +79,42 @@ const groups = currentProject
         >
           {p.data.name}
         </a>
+        {currentProject?.id === p.id && (
+          <div class="sidebar-project">
+            {groups.map((group, i) => (
+              <>
+                <nav class="nav__items">
+                  <h3 class="nav__title">
+                    <a href={group.href}>{group.title}</a>
+                  </h3>
+                  <ul>
+                    {group.items.map((item) => (
+                      <li>
+                        {item.external_url ? (
+                          <a href={item.external_url} target="_blank" rel="noopener">
+                            {item.title}
+                          </a>
+                        ) : (
+                          <a
+                            href={item.url}
+                            class:list={{ active: item.url === currentPath }}
+                          >
+                            {item.title}
+                          </a>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
+                {i < groups.length - 1 && <hr class="sidebar-rule" />}
+              </>
+            ))}
+          </div>
+        )}
       </li>
     ))}
   </ul>
 </nav>
-
-{currentProject && (
-  <div class="sidebar-project">
-    {groups.map((group, i) => (
-      <>
-        <nav class="nav__items">
-          <h3 class="nav__title">
-            <a href={group.href}>{group.title}</a>
-          </h3>
-          <ul>
-            {group.items.map((item) => (
-              <li>
-                {item.external_url ? (
-                  <a href={item.external_url} target="_blank" rel="noopener">
-                    {item.title}
-                  </a>
-                ) : (
-                  <a href={item.url} class:list={{ active: item.url === currentPath }}>
-                    {item.title}
-                  </a>
-                )}
-              </li>
-            ))}
-          </ul>
-        </nav>
-        {i < groups.length - 1 && <hr class="sidebar-rule" />}
-      </>
-    ))}
-  </div>
-)}
 
 <hr class="sidebar-rule" />
 <nav class="nav__items">

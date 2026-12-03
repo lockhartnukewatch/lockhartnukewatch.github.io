@@ -1,20 +1,22 @@
 ---
 title: What's Inside the Steel Can? PWR-20 Fuel, Decay Heat, and Release Risks
+draft: true
 ---
-**Read this first: everything in this post that is a number about the
-reactor itself is an educated guess.** Last Energy has not published
+**Disclaimer: everything in this post is an educated guess by a non-subject matter expert.** Last Energy has not published
 the PWR-20's core design, fuel inventory, decay-heat system, accident
 analysis, or containment-failure analysis. Its October 2026 filing
 covers only the foundation ([PSAR, §1.1](/assets/pdf/last-energy-2026-10-20-enc2-psar.pdf));
 the whole reactor safety case is deferred to a future "Part Two"
-application. What the company *has* disclosed — the reactor type, size,
-fuel type, vault dimensions, and the no-refueling scheme — is enough to
-do back-of-envelope arithmetic, and that arithmetic is what this post
-is. Every estimate below is our calculation, not the company's, and
-each input is linked. When Part Two is filed, we will redo this with
-the company's actual numbers.
+application. With this lack of transparency, how can we know what to expect from this project?
 
-## What we know (company's own words)
+The company *has* disclosed the reactor type, size,
+fuel type, vault dimensions, and a no-refueling scheme. From these, it is possible to perform some informed speculation based on the physics and what is currently known about other reactors that run on the same fuel type (LEU).
+
+We're filling in the blanks with a slightly educated guess, due to the lack of transparency on this project. Our collective health and safety is at stake here. We should be considering what could possibly go wrong with this project, and what those impacts could be.
+
+Hopefull when Part Two is filed by Last Energy, these blanks can be filled in with more certainty. If they're not redacted under NDA.
+
+## What we know
 
 From the company's [Regulatory Engagement Plan, July
 2026](https://www.nrc.gov/docs/ML2621/ML26217A115.pdf) ("REP") and

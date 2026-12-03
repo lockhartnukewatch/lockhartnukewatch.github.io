@@ -1,6 +1,6 @@
 ---
 title: NRC accepts Last Energy's Limited Work Authorization for the Maxwell site
-date: 2026-11-19
+date: 2026-12-03
 description: "The NRC accepted Last Energy's application to begin foundation work for a 20 MWe microreactor near Maxwell, TX on November 19, 2026. What acceptance means, the review schedule, and what to watch next."
 ---
 The NRC has **accepted** [Last Energy Inc.'s application](https://www.nrc.gov/docs/ML2629/ML26294A162.html) for a Limited Work Authorization at its proposed PWR-20 microreactor site in Maxwell, Caldwell County, about ten miles from Lockhart.

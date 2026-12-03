@@ -20,7 +20,9 @@ const updates = (await getCollection('updates'))
   .sort((a, b) =>
   (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0),
 );
-const topics = (await getCollection('topics')).sort((a, b) => a.id.localeCompare(b.id));
+const topics = (await getCollection('topics'))
+  .filter((e) => !e.data.draft)
+  .sort((a, b) => a.id.localeCompare(b.id));
 const archive = (await getCollection('archive')).sort((a, b) => a.id.localeCompare(b.id));
 
 // Normalize /index.html → / (dev uses /, preview serves /index.html).

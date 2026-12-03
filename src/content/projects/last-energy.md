@@ -2,12 +2,14 @@
 name: "Last Energy, Maxwell, Texas"
 description: "Last Energy filed for a limited work authorization to begin construction of its PWR-20 microreactor (20 MWe) at a 44-acre site near Maxwell, Caldwell County, about 10 miles from Lockhart. This page covers what the NRC application says, and what it doesn't."
 ---
-A second nuclear project is now in the works in Central Texas, about ten
+A nuclear project is now in the works in Central Texas, about ten
 miles from Groves: **Last Energy Inc.**, a privately held Austin (and
 D.C.) company, has applied to the NRC for permission to begin
 constructing a **20-megawatt PWR-20 "microreactor"** on a 44-acre
 property at **439 Mary Lane in the unincorporated community of
 Maxwell, Caldwell County**, roughly ten miles northwest of Lockhart.
+
+Unlike [Oklo's Groves](/oklo/) project, this reactor is targeted specifically to power the surrounding data centers in the area. Without those data centers, there is no demand for this reactor.
 
 <figure class="site-map">
   <iframe

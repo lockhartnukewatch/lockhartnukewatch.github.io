@@ -16,11 +16,6 @@ const projects = (await getCollection('projects')).sort((a, b) =>
   description="Lockhart Nuke Watch tracks the nuclear projects being built in the Lockhart, Texas area — starting with Oklo's Groves isotope production reactor: what they are, what the regulators have approved, and the questions the public should be asking."
 >
   <h1>Nuclear projects near Lockhart</h1>
-  <p>
-    "Lockhart Nuke Watch" gathers plain-language information about the
-    nuclear projects being built in the Lockhart, Texas area. Pick a project
-    to dive in; each one has its own updates, FAQ topics, and archive.
-  </p>
   <ul class="project-cards">
     {projects.map((p) => (
       <li class="project-card">
@@ -32,8 +27,7 @@ const projects = (await getCollection('projects')).sort((a, b) =>
     ))}
   </ul>
   <p>
-    A new nuclear project is coming to the area. When there is something to
-    dig into, it will get its own page here.
+    Know of a project in our area not listed here? Contact us.
   </p>
   <h2>Latest updates</h2>
   <UpdateFeed />

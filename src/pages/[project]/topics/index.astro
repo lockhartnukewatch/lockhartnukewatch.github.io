@@ -17,6 +17,7 @@ export async function getStaticPaths() {
 const { project } = Astro.props;
 const topics = (await getCollection('topics'))
   .filter((e) => e.id.startsWith(`${project.id}/`))
+  .filter((e) => !e.data.draft)
   .sort((a, b) => a.id.localeCompare(b.id));
 ---
 

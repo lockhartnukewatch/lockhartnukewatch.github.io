@@ -16,7 +16,7 @@ dismiss **with prejudice on December 2, 2026, today**.
 | *Last Energy, Inc. v. U.S. Department of Energy*, 1:25-cv-00431 | D.D.C. (Judge Kelly) | Feb. 13, 2025 | FOIA: compel DOE to produce records about Last Energy | Pending; DOE is producing a ~2.9 GB backlog at 450 pages/month |
 | *Zuckerman v. Last Energy, Inc. & Kugelmass*, 1:2026-cv-02837 | D.D.C. (Judge Nichols) | Jul. 14, 2026 (D.C. Superior Ct.; removed Aug. 11) | Former executive says he was fired "for cause" the day he tried to exercise ~$1.5M in vested stock options | Motion to dismiss pending |
 | *Withers v. Last Energy, Inc.*, 8:24-cv-02162 | M.D. Fla. (Judge Jung) | Sept. 12, 2024 | Declaratory-judgment action; emergency motion over a state injunction and a federal grand jury subpoena | **Closed Oct. 3, 2024**, three weeks after filing |
-| *State of Texas v. U.S. NRC* (Last Energy a co-plaintiff), 6:24-cv-00507 | E.D. Tex., Tyler (Judge Kernodle) | Dec. 30, 2024 | APA attack on the NRC's 1956 "Utilization Facility Rule" (10 CFR § 50.2) | **Joint stipulation of dismissal with prejudice filed Dec. 2, 2026** |
+| *State of Texas v. U.S. NRC* (Last Energy a co-plaintiff), 6:24-cv-00507 | E.D. Tex., Tyler (Judge Kernodle) | Dec. 30, 2024 | APA attack on the NRC's 1956 "Utilization Facility Rule" ([10 CFR § 50.2](https://www.ecfr.gov/current/title-10/chapter-I/part-50/section-50.2)) | **Joint stipulation of dismissal with prejudice filed Dec. 2, 2026** |
 
 ## 1. The FOIA case: what DOE records exist about Last Energy
 
@@ -183,7 +183,7 @@ Regulatory Commission, [6:24-cv-00507 (E.D. Tex., Tyler
 Division)](https://www.courtlistener.com/docket/69506239/state-of-texas-v-us-nuclear-regulatory-commission/)**,
 an Administrative Procedure Act suit, filed December 30, 2024, seeking
 a declaration that the NRC's **"Utilization Facility
-Rule"** (10 CFR § 50.2) is unlawful and its vacatur.
+Rule"** ([10 CFR § 50.2](https://www.ecfr.gov/current/title-10/chapter-I/part-50/section-50.2)) is unlawful and its vacatur.
 
 The target is older than the NRC. In **1956**, the AEC codified a
 definition of "utilization facility" (a class of facility that

@@ -9,7 +9,7 @@ NRC has licensed the reactor itself.
 ## The rule: "construction" vs. preconstruction
 
 The NRC's rules draw a bright line between **construction** and
-preconstruction work (10 CFR 50.10(a)):
+preconstruction work ([10 CFR 50.10(a)](https://www.ecfr.gov/current/title-10/chapter-I/part-50/subpart-A/section-50.10#p-50.10(a))):
 
 - **Construction** — and therefore requiring NRC authorization — is the
   "driving of piles, subsurface preparation, placement of backfill,
@@ -27,16 +27,16 @@ the full application is still under review.
 
 ## How it works
 
-Under 10 CFR 50.10(d), an applicant for a Section 103 license (a
+Under [10 CFR 50.10(d)](https://www.ecfr.gov/current/title-10/chapter-I/part-50/subpart-A/section-50.10#p-50.10(d)), an applicant for a Section 103 license (a
 commercial electric generation plant) can request an LWA as part of a
 complete construction permit application, or — as Last Energy did — as a
-**partial application** under 10 CFR 2.101(a)(9), the "Part One" of a
+**partial application** under [10 CFR 2.101(a)(9)](https://www.ecfr.gov/current/title-10/chapter-I/part-2/subpart-A/section-2.101#p-2.101(a)(9)), the "Part One" of a
 two-part filing. The application must include:
 
 1. a **safety analysis report** covering the portions of the facility
    within the scope of the LWA, demonstrating the work will meet the
    applicable NRC design requirements;
-2. an **environmental report** (10 CFR 51.49);
+2. an **environmental report** ([10 CFR 51.49](https://www.ecfr.gov/current/title-10/chapter-I/part-51/subpart-A/section-51.49));
 3. a **plan for redress** of the activities, should the LWA be revoked or
    the associated construction permit be denied — Last Energy's plan
    commits to redressing the site within 18 months.
@@ -61,9 +61,10 @@ Two consequences are worth emphasizing:
 - Issuance of the LWA **"has no bearing"** on the eventual construction
   permit decision — but the *environmental impact statement* for the full
   application, by rule, will not address the holder's sunk costs, and a
-  contested-hearing presiding officer will not either (10 CFR
-  50.10(f)). In other words, the rule anticipates that foundation work
-  may be on the ground by the time the real decision is made.
+  contested-hearing presiding officer will not either
+  ([10 CFR 50.10(f)](https://www.ecfr.gov/current/title-10/chapter-I/part-50/subpart-A/section-50.10#p-50.10(f))).
+  In other words, the rule anticipates that foundation work may be on
+  the ground by the time the real decision is made.
 
 ## Why it matters for Maxwell
 

@@ -2,6 +2,7 @@
 title: The Maxwell reactor site is under contract, and its seller of record is not Last Energy
 date: 2026-12-01
 description: "Caldwell County tax rolls and the MLS record show the 94.95-acre site at 439 Mary Lane was owned by Russell L. Strandtmann, listed Dec. 11, 2025 at $3,323,250, and under contract since about November 2026. Last Energy's NRC filing says the land is 'controlled by' the company."
+draft: true
 ---
 New documents from the county and the MLS close in the picture of
 **who actually owns the land** under Last Energy's proposed PWR-20

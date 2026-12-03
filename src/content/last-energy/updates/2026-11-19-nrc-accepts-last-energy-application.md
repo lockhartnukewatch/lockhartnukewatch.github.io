@@ -1,9 +1,13 @@
 ---
-title: NRC accepts Last Energy's Maxwell application and sets the review schedule
+title: NRC accepts Last Energy's Limited Work Authorization for the Maxwell site
 date: 2026-11-19
 description: "The NRC accepted Last Energy's application to begin foundation work for a 20 MWe microreactor near Maxwell, TX on November 19, 2026. What acceptance means, the review schedule, and what to watch next."
 ---
 The NRC has **accepted** [Last Energy Inc.'s application](https://www.nrc.gov/docs/ML2629/ML26294A162.html) for a Limited Work Authorization at its proposed PWR-20 microreactor site in Maxwell, Caldwell County, about ten miles from Lockhart.
+
+This is not an acceptance or approval of a _nuclear reactor_, at least _not yet_. It is a green light for an approval process to begin for digging a hole in the ground and laying the foundation for such a reactor to be installed.
+
+**This process requires a mandatory public hearing, likely in 2027. If you are at all concerned about this project, you really need to attend that hearing, ask questions and share your views when that hearing is announced.**
 
 Per the NRC Region IV liaison's acceptance letter of **November 19, 2026**, the application filed October 20, 2026 has been found acceptable for docketing, and a "predictable review schedule" has been established:
 
@@ -19,15 +23,17 @@ Per the NRC Region IV liaison's acceptance letter of **November 19, 2026**, the 
 The NRC's project page currently lists the project dashboard as
 "Under Development."
 
-**Updated December 1, 2026:** the docket number, the acceptance letter, and the Federal Register notice of receipt are now public, and we have posted [a copy of the acceptance letter](/assets/pdf/last-energy-2026-11-19-nrc-acceptance-letter.pdf) alongside the [application itself](https://www.nrc.gov/docs/ML2629/ML26294A162.html). The docket number assigned to the application is **05000621** (the Federal Register notice lists docket ID [NRC-2026-5116](https://www.regulations.gov/docket/NRC-2026-5116/document)). The [notice of receipt](https://www.federalregister.gov/documents/2026/11/05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization) (91 FR 69895, Nov. 5, 2026) confirms the NRC "has received" Part One of the two-part application and describes the requested LWA work ("subsurface preparation, grout backfill, installation of a steel liner, and driving of steel H-piles") for the **PWR-20** reactor at the "Caldwell Site" in Caldwell County. It points to the NRC project page, which is [now live](https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/last-energy-inc-caldwell-site-caldwell-county-texas).
+The Federal Register notice of receipt are now public, and we have posted [a copy of the acceptance letter](/assets/pdf/last-energy-2026-11-19-nrc-acceptance-letter.pdf) alongside the [application itself](https://www.nrc.gov/docs/ML2629/ML26294A162.html). The NRC "has received" Part One of the two-part application from Last Energy, which describes the requested LWA work ("subsurface preparation, grout backfill, installation of a steel liner, and driving of steel H-piles") for a **PWR-20** reactor at the "Caldwell Site" in Caldwell County. It points to the NRC project page, which is [now live](https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/last-energy-inc-caldwell-site-caldwell-county-texas).
 
-The letter adds two more details. First, the NRC has set a **fixed fee cap of $931,000** for its review of the LWA application ([10 CFR 170.33](https://www.ecfr.gov/current/title-10/chapter-I/part-170/section-170.33)), a useful benchmark for the scale of the work the staff expects to do. Second, the staff says the application is missing information it needs: **supplemental site characterization and foundation design information for the pile foundation and excavation stability, plus a cultural and historical resources survey**, all due from Last Energy **no later than May 31, 2027**, and the environmental review schedule depends on it. The letter names Zeinab Farahmandfar (lead project manager), Allen Fetter (senior project manager), and Bill Burris (environmental project manager) as NRC contacts.
+The NRC has set a **fixed fee cap of $931,000** for its review of the LWA application ([10 CFR 170.33](https://www.ecfr.gov/current/title-10/chapter-I/part-170/section-170.33)). This is indicative of the scale of the work the NRC staff expects to do. Second, the staff says the application is missing information it needs: **supplemental site characterization and foundation design information for the pile foundation and excavation stability, plus a cultural and historical resources survey**, all due from Last Energy **no later than May 31, 2027**, and the environmental review schedule depends on it.
 
 ## What the application actually asks for
 
-As [our project overview](/) lays out, the LWA is a narrow authorization: to drive **nine steel H-piles**, install a **steel liner**, and place **bentonite grout**, the permanent foundation for the reactor's Power Vault. No reactor, no radioactive material. Full construction is a second application with its own review and public process.
+As [our project overview](/last-energy/) lays out, the LWA is a narrow authorization: to drive **nine steel H-piles**, install a **steel liner**, and place **bentonite grout**, the permanent foundation for the reactor's Power Vault. No reactor, no radioactive material. Full construction is a second application with its own review and public process.
 
-We wrote up how this mechanism works in our [What is a Limited Work Authorization?](/last-energy/topics/00-what-is-a-limited-work-authorization/) topic, including the rule's quiet provision that the final EIS and any contested-hearing presiding officer need not consider the applicant's *sunk costs* once foundation work is under way.
+See [What is a Limited Work Authorization?](/last-energy/topics/00-what-is-a-limited-work-authorization/) for what to expect in 2027-2028. Note that this work may proceed at Last Energy's own risk. The final Environmental Impact Statement (EIS) and any contested-hearing presiding officer need not consider the applicant's *sunk costs* once foundation work is under way.
+
+**This decision is supposed to be impartial, not influenced by business interest.**
 
 ## What "acceptance" means
 

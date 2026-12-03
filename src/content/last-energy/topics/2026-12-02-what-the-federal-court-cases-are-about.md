@@ -1,24 +1,92 @@
 ---
-title: What Last Energy's federal court cases are actually about
+title: What are Last Energy's federal court cases all about?
 date: 2026-12-02
-description: "We read the complaints, motions, and orders behind the federal cases involving Last Energy: a FOIA suit over DOE records, a former executive's stock-option dispute, a Florida case that died in three weeks, and a challenge to NRC licensing authority dropped with prejudice today."
+description: "Analysis of the federal cases involving Last Energy and how they relate to the Caldwell county reactor project."
 ---
-Last Energy has been a party to four federal court cases, and none of
-them concerns local approval of the Maxwell reactor. We have read the
-actual complaints, motions, and orders in each of them. Here is what
-each case is, including **a 2024 challenge, in which Last
+Last Energy has been a party to four federal court cases. Most relevant to the Caldwell county reactor project: **a 2024 challenge, in which Last
 Energy was a co-plaintiff with four states, to the legal foundation of
 the NRC's licensing authority**, which the parties stipulated to
-dismiss **with prejudice on December 2, 2026, today**.
+dismiss **with prejudice on December 2, 2026**.
 
 | Case | Court | Filed | About | Status (Dec. 2, 2026) |
 |---|---|---|---|---|
+| *State of Texas v. U.S. NRC* (Last Energy a co-plaintiff), 6:24-cv-00507 | E.D. Tex., Tyler (Judge Kernodle) | Dec. 30, 2024 | APA attack on the NRC's 1956 "Utilization Facility Rule" ([10 CFR § 50.2](https://www.ecfr.gov/current/title-10/chapter-I/part-50/section-50.2)) | **Joint stipulation of dismissal with prejudice filed Dec. 2, 2026** |
 | *Last Energy, Inc. v. U.S. Department of Energy*, 1:25-cv-00431 | D.D.C. (Judge Kelly) | Feb. 13, 2025 | FOIA: compel DOE to produce records about Last Energy | Pending; DOE is producing a ~2.9 GB backlog at 450 pages/month |
 | *Zuckerman v. Last Energy, Inc. & Kugelmass*, 1:2026-cv-02837 | D.D.C. (Judge Nichols) | Jul. 14, 2026 (D.C. Superior Ct.; removed Aug. 11) | Former executive says he was fired "for cause" the day he tried to exercise ~$1.5M in vested stock options | Motion to dismiss pending |
 | *Withers v. Last Energy, Inc.*, 8:24-cv-02162 | M.D. Fla. (Judge Jung) | Sept. 12, 2024 | Declaratory-judgment action; emergency motion over a state injunction and a federal grand jury subpoena | **Closed Oct. 3, 2024**, three weeks after filing |
-| *State of Texas v. U.S. NRC* (Last Energy a co-plaintiff), 6:24-cv-00507 | E.D. Tex., Tyler (Judge Kernodle) | Dec. 30, 2024 | APA attack on the NRC's 1956 "Utilization Facility Rule" ([10 CFR § 50.2](https://www.ecfr.gov/current/title-10/chapter-I/part-50/section-50.2)) | **Joint stipulation of dismissal with prejudice filed Dec. 2, 2026** |
 
-## 1. The FOIA case: what DOE records exist about Last Energy
+## NRC licensing challenge and dismissal
+
+The most consequential of these cases:
+**State of Texas; State of Utah; Last Energy, Inc. v. U.S. Nuclear
+Regulatory Commission, [6:24-cv-00507 (E.D. Tex., Tyler
+Division)](https://www.courtlistener.com/docket/69506239/state-of-texas-v-us-nuclear-regulatory-commission/)**,
+an Administrative Procedure Act suit, filed December 30, 2024, seeking
+a declaration that the NRC's **"Utilization Facility
+Rule"** ([10 CFR § 50.2](https://www.ecfr.gov/current/title-10/chapter-I/part-50/section-50.2)) is unlawful and its vacatur.
+
+Our reading of this case, it is a direct challenge to the NRC's authority to regulate exactly the type of reactor Last Energy is trying to build in Maxwell, Texas.
+
+The target is older than the NRC. In **1956**, the AEC codified a
+definition of "utilization facility" (a class of facility that
+requires an operating license) as *"[a]ny nuclear reactor other than
+one designed or used primarily for the formation of plutonium or
+U-233"*: in effect, **every power-producing reactor, of any size**.
+The [76-page
+complaint](https://storage.courtlistener.com/recap/gov.uscourts.txed.235070/gov.uscourts.txed.235070.1.0.pdf)
+argued that Congress, in the Atomic Energy Act, had limited the
+agency's licensing reach to facilities involving special nuclear
+material "in such quantity as to be of significance to the common
+defense and security, or in such manner as to affect the health and
+safety of the public," and that the 1956 rule, adopted
+unexplainedly right after that statutory narrowing, **swept in
+reactors the statute exempted**, from a university's five-watt
+research reactor (the complaint uses Texas A&M's, "barely strong
+enough to power a small LED lightbulb") up to microreactors. The
+ask: vacate the rule, and declare the plaintiffs' reactors (the
+complaint expressly names "Last Energy's proposed SMRs and
+microreactors") **not utilization facilities** at all. In the
+plaintiffs' framing, small sealed microreactors would not need an NRC
+operating license, or would at least be licensed under a new,
+narrower regime.
+
+The coalition grew in April 2025: the [amended
+complaint](https://www.myfloridalegal.com/sites/default/files/2025-04/texas-v.-nrc-first-amended-complaint.pdf)
+added the **States of Louisiana and Florida, the Arizona State
+Legislature, and two other developers (Deep Fission and Valar
+Atomics)**. Last Energy's counsel in the case was, again, Boyden Gray
+(the same firm as in the FOIA suit). The NRC moved to dismiss in
+April 2025, but the court stayed the case in abeyance on May 1, 2025
+and let the parties "continue to confer regarding potential terms of
+a settlement", with the stay renewed roughly every 45–60 days,
+through a lapse and restoration of appropriations in fall 2025. On
+**June 24, 2026, all five state and legislative plaintiffs
+voluntarily dismissed** without prejudice, leaving the three SMR
+companies. Then, per the [September 2, 2026 joint status
+report](https://storage.courtlistener.com/recap/gov.uscourts.txed.235070/gov.uscourts.txed.235070.57.0.pdf),
+the remaining parties were still conferring, until today: **on
+December 2, 2026, the docket shows a joint stipulation of dismissal
+with prejudice** (filed by the NRC, in whose office the case was
+stipulated). No final dismissal order appears on the public docket as
+of this writing.
+
+What the outcome means for Maxwell: **no court ever ruled** that the
+NRC lacks authority over small reactors, and with prejudice, the
+question is dead. The NRC's 1956-era hook (the very rule that makes a
+construction and operating license a precondition for *any* reactor)
+survives untouched. Last Energy's PWR-20 at Maxwell still has to go
+through the licensing path we are tracking: docket 05000621, the
+[December docketing notice](/last-energy/updates/2026-11-19-nrc-accepts-last-energy-application/),
+the mandatory public hearing, the SER. This does not mean the
+regulatory ground isn't moving: as we noted in our [November 19
+post](/last-energy/updates/2026-11-19-nrc-accepts-last-energy-application/),
+the NRC is proposing a **wholly new Part 57 framework** for
+microreactors, and
+the industry's litigation was one pressure on that rewrite. But the
+frontal attack on the NRC's jurisdiction is over, having produced no
+precedent and no relief.
+
+## The FOIA case: what DOE records exist about Last Energy
 
 **[Last Energy, Inc. v. U.S. Department of Energy, 1:25-cv-00431 (D.D.C.)](https://www.courtlistener.com/docket/69640194/last-energy-inc-v-us-department-of-energy/)**
 is the only one of these where the company is the *plaintiff*. The
@@ -62,7 +130,7 @@ days; the next is due in early January.
 The documents as they arrive may tell us what the federal government
 knew about Last Energy (and from whom) for three-plus years.
 
-## 2. The stock-option case: a former executive and the day he was fired
+## Stock-option dispute from a former executive
 
 **[Zuckerman v. Last Energy, Inc. and Bret Kugelmass, 1:2026-cv-02837
 (D.D.C.)](https://www.courtlistener.com/docket/74222077/zuckerman-v-last-energy-inc/)**
@@ -136,11 +204,11 @@ allegation that it **routinely obstructed employees from exercising
 vested equity**. The allegations are the plaintiff's, not findings,
 and the company denies wrongdoing.
 
-## 3. The Florida case that vanished in three weeks
+## The Florida case that vanished in three weeks
 
 **[Withers v. Last Energy, Inc., 8:24-cv-02162 (M.D.
 Fla.)](https://www.courtlistener.com/docket/69158773/withers-v-last-energy-inc/)**
-is the odd one. Ashley Withers, through St. Petersburg attorney Jesse
+is an odd one. Ashley Withers, through St. Petersburg attorney Jesse
 Skipper, filed a declaratory-judgment action on **September 12, 2024**
 naming, unusually, the **"6th Judicial Circuit Court, State of
 Florida," the United States, and Last Energy, Inc.** Judge **William
@@ -174,75 +242,6 @@ Maxwell project, and we include it because it is the only one of the
 company's named filings outside the D.C. circuit; we caveat that case
 aggregators group by party name, and this record does not let us
 verify from the face of it that this is the same Last Energy.
-
-## 4. The NRC licensing challenge, and what its dismissal meant
-
-The fourth of these cases is also, in our view, the most consequential:
-**State of Texas; State of Utah; Last Energy, Inc. v. U.S. Nuclear
-Regulatory Commission, [6:24-cv-00507 (E.D. Tex., Tyler
-Division)](https://www.courtlistener.com/docket/69506239/state-of-texas-v-us-nuclear-regulatory-commission/)**,
-an Administrative Procedure Act suit, filed December 30, 2024, seeking
-a declaration that the NRC's **"Utilization Facility
-Rule"** ([10 CFR § 50.2](https://www.ecfr.gov/current/title-10/chapter-I/part-50/section-50.2)) is unlawful and its vacatur.
-
-The target is older than the NRC. In **1956**, the AEC codified a
-definition of "utilization facility" (a class of facility that
-requires an operating license) as *"[a]ny nuclear reactor other than
-one designed or used primarily for the formation of plutonium or
-U-233"*: in effect, **every power-producing reactor, of any size**.
-The [76-page
-complaint](https://storage.courtlistener.com/recap/gov.uscourts.txed.235070/gov.uscourts.txed.235070.1.0.pdf)
-argued that Congress, in the Atomic Energy Act, had limited the
-agency's licensing reach to facilities involving special nuclear
-material "in such quantity as to be of significance to the common
-defense and security, or in such manner as to affect the health and
-safety of the public," and that the 1956 rule, adopted
-unexplainedly right after that statutory narrowing, **swept in
-reactors the statute exempted**, from a university's five-watt
-research reactor (the complaint uses Texas A&M's, "barely strong
-enough to power a small LED lightbulb") up to microreactors. The
-ask: vacate the rule, and declare the plaintiffs' reactors (the
-complaint expressly names "Last Energy's proposed SMRs and
-microreactors") **not utilization facilities** at all. In the
-plaintiffs' framing, small sealed microreactors would not need an NRC
-operating license, or would at least be licensed under a new,
-narrower regime.
-
-The coalition grew in April 2025: the [amended
-complaint](https://www.myfloridalegal.com/sites/default/files/2025-04/texas-v.-nrc-first-amended-complaint.pdf)
-added the **States of Louisiana and Florida, the Arizona State
-Legislature, and two other developers (Deep Fission and Valar
-Atomics)**. Last Energy's counsel in the case was, again, Boyden Gray
-(the same firm as in the FOIA suit). The NRC moved to dismiss in
-April 2025, but the court stayed the case in abeyance on May 1, 2025
-and let the parties "continue to confer regarding potential terms of
-a settlement", with the stay renewed roughly every 45–60 days,
-through a lapse and restoration of appropriations in fall 2025. On
-**June 24, 2026, all five state and legislative plaintiffs
-voluntarily dismissed** without prejudice, leaving the three SMR
-companies. Then, per the [September 2, 2026 joint status
-report](https://storage.courtlistener.com/recap/gov.uscourts.txed.235070/gov.uscourts.txed.235070.57.0.pdf),
-the remaining parties were still conferring, until today: **on
-December 2, 2026, the docket shows a joint stipulation of dismissal
-with prejudice** (filed by the NRC, in whose office the case was
-stipulated). No final dismissal order appears on the public docket as
-of this writing.
-
-What the outcome means for Maxwell: **no court ever ruled** that the
-NRC lacks authority over small reactors, and with prejudice, the
-question is dead. The NRC's 1956-era hook (the very rule that makes a
-construction and operating license a precondition for *any* reactor)
-survives untouched. Last Energy's PWR-20 at Maxwell still has to go
-through the licensing path we are tracking: docket 05000621, the
-[December docketing notice](/last-energy/updates/2026-11-19-nrc-accepts-last-energy-application/),
-the mandatory public hearing, the SER. This does not mean the
-regulatory ground isn't moving: as we noted in our [November 19
-post](/last-energy/updates/2026-11-19-nrc-accepts-last-energy-application/),
-the NRC is proposing a **wholly new Part 57 framework** for
-microreactors, and
-the industry's litigation was one pressure on that rewrite. But the
-frontal attack on the NRC's jurisdiction is over, having produced no
-precedent and no relief.
 
 ## What we're watching now
 

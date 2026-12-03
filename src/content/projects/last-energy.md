@@ -129,17 +129,6 @@ website. The NRC's review has not independently verified them.
   required contents of a PSAR are set by [10
   CFR 50.34](https://www.ecfr.gov/current/title-10/chapter-I/part-50/subpart-A/section-50.34)).
 
-## Who owns the land
-
-Per the 2026 certified tax roll (as of July 31, 2026), the 94.95 acres
-under the proposed reactor site are still owned by **Russell L.
-Strandtmann of Juneau, Alaska**, not by Last Energy, and the entire
-tract was listed in December 2025 at **$3,323,250**. It has been
-**under contract since about November 2026**, with no buyer disclosed.
-Last Energy's own filing says the land is "controlled by" the company.
-We wrote up the full chain (the parcels, the 2019 deed, the family,
-and the listing) in [Who Owns the Land?](/last-energy/topics/01-property-sale-and-ownership/).
-
 ## Company background and adjacent projects
 
 - Last Energy grew out of the **Energy Impact Center**, the research
@@ -150,7 +139,7 @@ and the listing) in [Who Owns the Land?](/last-energy/topics/01-property-sale-an
   2019). Its board includes **Jed McCaleb** (Ripple co-founder,
   founder of the Vast space station) and **Luke Nosek** (PayPal
   co-founder); it raised a $100M+ Series C in December 2025
-  ([TechCrunch](https://techcrunch.com/2025-12-16/nuclear-startup-last-energy-raises-100m-for-its-steel-encased-micro-reactor/),
+  ([TechCrunch](https://techcrunch.com/2025/12/16/nuclear-startup-last-energy-raises-100m-for-its-steel-encased-micro-reactor/),
   [The Mixed Times](https://www.mixedtimes.com/news/the-nuclear-startup-suing-the-nrc-is-asking-for-a-permit)).
   It is privately held, with no SEC filings.
 - Its 5 MWe **PWR-5 pilot** at Texas A&M-RELLIS in Bryan, Texas is

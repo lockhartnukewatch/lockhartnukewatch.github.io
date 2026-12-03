@@ -1,27 +1,24 @@
 ---
-title: What Last Energy's Federal Court Cases Are Actually About
+title: What Last Energy's federal court cases are actually about
 date: 2026-12-02
-description: "We read the complaints, motions, and orders behind the federal cases involving Last Energy — a FOIA suit over DOE records, a former executive's stock-option dispute, a Florida case that died in three weeks, and a challenge to NRC licensing authority dropped with prejudice today."
+description: "We read the complaints, motions, and orders behind the federal cases involving Last Energy: a FOIA suit over DOE records, a former executive's stock-option dispute, a Florida case that died in three weeks, and a challenge to NRC licensing authority dropped with prejudice today."
 ---
-In [How did this get here?](/last-energy/updates/2026-12-02-how-did-this-get-here/)
-we listed the company's public federal court filings in one-line table form
-and noted that none of them concerns local approval of the Maxwell
-reactor. That was true — but the one-liners were thin. We have now read
-the actual complaints, motions, and orders. Here is what each case
-really is, plus a **fourth federal case that the earlier list missed**:
-a 2024 challenge, in which Last Energy was a co-plaintiff with four
-states, to the legal foundation of the NRC's licensing authority —
-which the parties stipulated to dismiss **with prejudice on December
-2, 2026, today**.
+Last Energy has been a party to four federal court cases, and none of
+them concerns local approval of the Maxwell reactor. We have read the
+actual complaints, motions, and orders in each of them. Here is what
+each case is, including **a 2024 challenge, in which Last
+Energy was a co-plaintiff with four states, to the legal foundation of
+the NRC's licensing authority**, which the parties stipulated to
+dismiss **with prejudice on December 2, 2026, today**.
 
 | Case | Court | Filed | About | Status (Dec. 2, 2026) |
 |---|---|---|---|---|
-| *Last Energy, Inc. v. U.S. Department of Energy*, 1:25-cv-00431 | D.D.C. (Judge Kelly) | Feb. 13, 2025 | FOIA: compel DOE to produce records about Last Energy | Pending — DOE is producing a ~2.9 GB backlog at 450 pages/month |
+| *Last Energy, Inc. v. U.S. Department of Energy*, 1:25-cv-00431 | D.D.C. (Judge Kelly) | Feb. 13, 2025 | FOIA: compel DOE to produce records about Last Energy | Pending; DOE is producing a ~2.9 GB backlog at 450 pages/month |
 | *Zuckerman v. Last Energy, Inc. & Kugelmass*, 1:2026-cv-02837 | D.D.C. (Judge Nichols) | Jul. 14, 2026 (D.C. Superior Ct.; removed Aug. 11) | Former executive says he was fired "for cause" the day he tried to exercise ~$1.5M in vested stock options | Motion to dismiss pending |
-| *Withers v. Last Energy, Inc.*, 8:24-cv-02162 | M.D. Fla. (Judge Jung) | Sept. 12, 2024 | Declaratory-judgment action; emergency motion over a state injunction and a federal grand jury subpoena | **Closed Oct. 3, 2024** — three weeks after filing |
+| *Withers v. Last Energy, Inc.*, 8:24-cv-02162 | M.D. Fla. (Judge Jung) | Sept. 12, 2024 | Declaratory-judgment action; emergency motion over a state injunction and a federal grand jury subpoena | **Closed Oct. 3, 2024**, three weeks after filing |
 | *State of Texas v. U.S. NRC* (Last Energy a co-plaintiff), 6:24-cv-00507 | E.D. Tex., Tyler (Judge Kernodle) | Dec. 30, 2024 | APA attack on the NRC's 1956 "Utilization Facility Rule" (10 CFR § 50.2) | **Joint stipulation of dismissal with prejudice filed Dec. 2, 2026** |
 
-## 1. The FOIA case — what DOE records exist about Last Energy
+## 1. The FOIA case: what DOE records exist about Last Energy
 
 **[Last Energy, Inc. v. U.S. Department of Energy, 1:25-cv-00431 (D.D.C.)](https://www.courtlistener.com/docket/69640194/last-energy-inc-v-us-department-of-energy/)**
 is the only one of these where the company is the *plaintiff*. The
@@ -32,23 +29,23 @@ arises from **six FOIA requests Last Energy submitted on March 15 and
 six named DOE officials "regarding, referring or relating to Last
 Energy Inc." and a named affiliate, from January 1, 2021 to the present:
 
-- **Kathryn Huff** — Assistant Secretary for Nuclear Energy
-- **Aleshia Duncan** — Deputy Assistant Secretary for International Nuclear Energy Policy and Cooperation
-- **Alice Caponiti** — Deputy Assistant Secretary for Reactor Fleet and Advanced Reactor Deployment
-- **Jac Goodman** — Senior Advisor, Office of Nuclear Energy
-- **Paul Tumminia** — Senior Advisor, Office of International Affairs
-- **Robert Rudich** — DOE Attaché at the **U.S. Embassy in Poland**
+- Kathryn Huff, Assistant Secretary for Nuclear Energy
+- Aleshia Duncan, Deputy Assistant Secretary for International Nuclear Energy Policy and Cooperation
+- Alice Caponiti, Deputy Assistant Secretary for Reactor Fleet and Advanced Reactor Deployment
+- Jac Goodman, Senior Advisor, Office of Nuclear Energy
+- Paul Tumminia, Senior Advisor, Office of International Affairs
+- Robert Rudich, DOE Attaché at the **U.S. Embassy in Poland**
 
 The counts are straightforward: (1) DOE failed to make a determination
 within the 20-working-day FOIA deadline; (2) DOE unlawfully withholds
 responsive records; (3) declaratory judgment. The company asked the
 court to order DOE to search, determine, and produce.
 
-Two things stand out. First, the **international cast** — two
-international-policy officials and the Poland attaché — fits the
+The first feature is the **international cast** (two
+international-policy officials and the Poland attaché), which fits the
 company's own representation in a different suit that, as of 2024, it
 "has agreements to develop over 50 nuclear reactor facilities across
-Europe." Second, this is not a fight so much as a **slow production**:
+Europe." The second is that this is not a fight so much as a **slow production**:
 DOE's first interim response (April 25, 2025) reported 20 responsive
 documents, *all* requiring consultation with outside entities; an
 additional search then turned up **about 2.89 GB** of potentially
@@ -57,15 +54,15 @@ responsive records. Per the [joint status report of October 6,
 DOE has been processing that backlog at **450 pages per month**, with
 partial responses on March 1, April 2, May 1, June 4, July 13, August
 8, and September 16, 2026, and an eighth response due on or about
-October 16, 2026. The parties also disagree over fees — DOE has
+October 16, 2026. The parties also disagree over fees. DOE has
 classified Last Energy as a **commercial requester**; the company
 disputes that classification. Joint status reports are due every 90
 days; the next is due in early January.
 
 The documents as they arrive may tell us what the federal government
-knew about Last Energy — and from whom — for three-plus years.
+knew about Last Energy (and from whom) for three-plus years.
 
-## 2. The stock-option case — a former executive and the day he was fired
+## 2. The stock-option case: a former executive and the day he was fired
 
 **[Zuckerman v. Last Energy, Inc. and Bret Kugelmass, 1:2026-cv-02837
 (D.D.C.)](https://www.courtlistener.com/docket/74222077/zuckerman-v-last-energy-inc/)**
@@ -74,28 +71,30 @@ stock options worth, by his account, about $1.5 million**.
 
 The plaintiff, **Adam Zuckerman**, says he was Last Energy's **eighth
 employee**, joining in May 2020 as Vice President of Business
-Development. His May 6, 2020 offer letter provided a modest salary
+Development. His May 6, 2020 offer letter provided a base salary
 plus an option grant to buy **148,148 shares** under the company's
-2018 Equity Incentive Plan; **78,189 options had vested** by the time
-he left in July 2023, and none had been exercised.
+2018 Equity Incentive Plan; the complaint emphasizes that the options,
+not the salary, were the core of his compensation (the salary figure
+itself appears only in the complaint, which is not in the free public
+record). **78,189 options had vested** by the time he left in July
+2023, and none had been exercised.
 
 The complaint's narrative, as summarized in the [defendants'
 memorandum](https://storage.courtlistener.com/recap/gov.uscourts.dcd.295479/gov.uscourts.dcd.295479.10.1.pdf)
 and the [plaintiff's
 opposition](https://storage.courtlistener.com/recap/gov.uscourts.dcd.295479/gov.uscourts.dcd.295479.13.0.pdf):
 
-- **February 2023:** Zuckerman, already complaining that the company
+- February 2023: Zuckerman, already complaining that the company
   delayed or blocked *other employees'* efforts to exercise vested
   options, had a "heated argument" with CEO **Bret Kugelmass**, who
   allegedly told him that if he tried to exercise his vested options,
   the company would fire him the next day. Zuckerman reported the
-  threat to Last Energy's then-general counsel; afterward he says his
-  role was diminished and his client relationships handed to junior
-  staff.
-- **July 17, 2023:** he tendered his resignation; a two-week
-  transition was agreed with his supervisor and, he says, "approved"
-  by Kugelmass.
-- **July 18, 2023:** he submitted a request to exercise his vested
+  threat to Last Energy's then-general counsel; afterward he says the
+  company diminished his role and handed his client relationships to
+  junior staff.
+- July 17, 2023: he tendered his resignation; he and his supervisor
+  agreed on a two-week transition, which he says Kugelmass "approved."
+- July 18, 2023: he submitted a request to exercise his vested
   options (a process that takes two to five business days). Later that
   same day, Kugelmass emailed him that he was **terminated "for
   Cause" effective immediately**, following a "further inquiry" into
@@ -105,7 +104,7 @@ opposition](https://storage.courtlistener.com/recap/gov.uscourts.dcd.295479/gov.
   **post hoc**, concocted to strip him of options he had earned.
 
 He sued in D.C. Superior Court on July 14, 2026 (Case No.
-2026-CAB-004843) with six counts — breach of express contract, breach
+2026-CAB-004843) with six counts: breach of express contract, breach
 of the implied covenant of good faith and fair dealing, fraudulent
 misrepresentation, and three claims under the D.C. Wage Payment and
 Collection Law (including retaliation). Last Energy and Kugelmass
@@ -122,11 +121,11 @@ terminated by their own terms when he was fired for Cause, and that
 the fraud and wage-theft counts are the same contract claim
 repackaged. **A ruling on that motion is now pending.**
 
-Why this matters for readers of this site, beyond the merits: the
+Beyond the merits, the
 removal papers (signed by [Littler
 Mendelson](https://www.pacermonitor.com/public/case/66187310/ZUCKERMAN_v_LAST_ENERGY,_INC_et_al),
 the employment-law firm) confirm several corporate facts we had
-reconstructed from other sources — Last Energy was **incorporated in
+reconstructed from other sources: Last Energy was **incorporated in
 Delaware on November 20, 2018**, moved its headquarters to **4201 S.
 Congress Ave., #323, Austin** in April 2025, registered in Texas on
 **January 5, 2026** (matching the [land-sale
@@ -134,8 +133,8 @@ post](/last-energy/updates/2026-12-01-maxwell-site-under-contract/)),
 and CEO Kugelmass himself moved from D.C. to Austin in July 2025. And
 it shows the company is litigating, at the motion stage, an
 allegation that it **routinely obstructed employees from exercising
-vested equity**. These are the plaintiff's allegations, not findings —
-the company denies wrongdoing.
+vested equity**. The allegations are the plaintiff's, not findings,
+and the company denies wrongdoing.
 
 ## 3. The Florida case that vanished in three weeks
 
@@ -163,49 +162,48 @@ order](https://www.courtlistener.com/docket/69158773/3/withers-v-last-energy-inc
 No amended complaint came, and the clerk **closed the case on October
 3, 2024**.
 
-To be plain about what we do *not* know: the complaint itself is not
-in the free record (it is not in the RECAP archive; retrieving it
-requires a paid PACER pull), so the substance of the dispute — and
-any connection between Ashley Withers and Last Energy — is not
-established by the public docket. What the docket does show is a
-federal filing that appears to have attempted to use district court to
-displace a pending **state-court injunction** and/or a **federal grand
-jury subpoena**, which the court promptly declined to entertain.
-Nothing in the public record links this case to the Maxwell project,
-and we flag it because it is the only one of the company's named
-filings outside the D.C. circuit — while cautioning that case
+The limits of what we can say: the complaint itself is not in the
+free record (it is not in the RECAP archive; retrieving it requires a
+paid PACER pull), so the substance of the dispute (and any connection
+between Ashley Withers and Last Energy) is not established by the
+public docket. What the docket does show is a federal filing aimed at
+using district court to displace a pending **state-court injunction**
+and/or a **federal grand jury subpoena**; the court promptly declined
+to entertain it. Nothing in the public record links this case to the
+Maxwell project, and we include it because it is the only one of the
+company's named filings outside the D.C. circuit; we caveat that case
 aggregators group by party name, and this record does not let us
 verify from the face of it that this is the same Last Energy.
 
-## 4. The case the list missed — and what it meant
+## 4. The NRC licensing challenge, and what its dismissal meant
 
-The earlier post's inventory was missing the most consequential of the
-four: **State of Texas; State of Utah; Last Energy, Inc. v. U.S.
-Nuclear Regulatory Commission, [6:24-cv-00507 (E.D. Tex., Tyler
-Division)](https://www.courtlistener.com/docket/69506239/state-of-texas-v-us-nuclear-regulatory-commission/)** —
+The fourth of these cases is also, in our view, the most consequential:
+**State of Texas; State of Utah; Last Energy, Inc. v. U.S. Nuclear
+Regulatory Commission, [6:24-cv-00507 (E.D. Tex., Tyler
+Division)](https://www.courtlistener.com/docket/69506239/state-of-texas-v-us-nuclear-regulatory-commission/)**,
 an Administrative Procedure Act suit, filed December 30, 2024, seeking
 a declaration that the NRC's **"Utilization Facility
 Rule"** (10 CFR § 50.2) is unlawful and its vacatur.
 
 The target is older than the NRC. In **1956**, the AEC codified a
-definition of "utilization facility" — a class of facility that
-requires an operating license — as *"[a]ny nuclear reactor other than
+definition of "utilization facility" (a class of facility that
+requires an operating license) as *"[a]ny nuclear reactor other than
 one designed or used primarily for the formation of plutonium or
-U-233"*: in practice, **every power-producing reactor, of any size**.
+U-233"*: in effect, **every power-producing reactor, of any size**.
 The [76-page
 complaint](https://storage.courtlistener.com/recap/gov.uscourts.txed.235070/gov.uscourts.txed.235070.1.0.pdf)
 argued that Congress, in the Atomic Energy Act, had limited the
 agency's licensing reach to facilities involving special nuclear
 material "in such quantity as to be of significance to the common
 defense and security, or in such manner as to affect the health and
-safety of the public" — and that the 1956 rule, adopted
+safety of the public," and that the 1956 rule, adopted
 unexplainedly right after that statutory narrowing, **swept in
 reactors the statute exempted**, from a university's five-watt
 research reactor (the complaint uses Texas A&M's, "barely strong
 enough to power a small LED lightbulb") up to microreactors. The
-ask: vacate the rule, and declare the plaintiffs' reactors — the
+ask: vacate the rule, and declare the plaintiffs' reactors (the
 complaint expressly names "Last Energy's proposed SMRs and
-microreactors" — **not utilization facilities** at all. In the
+microreactors") **not utilization facilities** at all. In the
 plaintiffs' framing, small sealed microreactors would not need an NRC
 operating license, or would at least be licensed under a new,
 narrower regime.
@@ -218,13 +216,13 @@ Atomics)**. Last Energy's counsel in the case was, again, Boyden Gray
 (the same firm as in the FOIA suit). The NRC moved to dismiss in
 April 2025, but the court stayed the case in abeyance on May 1, 2025
 and let the parties "continue to confer regarding potential terms of
-a settlement" — with the stay renewed roughly every 45–60 days,
+a settlement", with the stay renewed roughly every 45–60 days,
 through a lapse and restoration of appropriations in fall 2025. On
 **June 24, 2026, all five state and legislative plaintiffs
 voluntarily dismissed** without prejudice, leaving the three SMR
 companies. Then, per the [September 2, 2026 joint status
 report](https://storage.courtlistener.com/recap/gov.uscourts.txed.235070/gov.uscourts.txed.235070.57.0.pdf),
-the remaining parties were still conferring — until today: **on
+the remaining parties were still conferring, until today: **on
 December 2, 2026, the docket shows a joint stipulation of dismissal
 with prejudice** (filed by the NRC, in whose office the case was
 stipulated). No final dismissal order appears on the public docket as
@@ -232,24 +230,25 @@ of this writing.
 
 What the outcome means for Maxwell: **no court ever ruled** that the
 NRC lacks authority over small reactors, and with prejudice, the
-question is dead. The NRC's 1956-era hook — the very rule that makes a
-construction and operating license a precondition for *any* reactor —
+question is dead. The NRC's 1956-era hook (the very rule that makes a
+construction and operating license a precondition for *any* reactor)
 survives untouched. Last Energy's PWR-20 at Maxwell still has to go
 through the licensing path we are tracking: docket 05000621, the
 [December docketing notice](/last-energy/updates/2026-11-19-nrc-accepts-last-energy-application/),
 the mandatory public hearing, the SER. This does not mean the
-regulatory ground isn't moving — as we noted on November 19, the NRC
-is proposing a **wholly new Part 57 framework** for microreactors, and
+regulatory ground isn't moving: as we noted in our [November 19
+post](/last-energy/updates/2026-11-19-nrc-accepts-last-energy-application/),
+the NRC is proposing a **wholly new Part 57 framework** for
+microreactors, and
 the industry's litigation was one pressure on that rewrite. But the
 frontal attack on the NRC's jurisdiction is over, having produced no
 precedent and no relief.
 
 ## What we're watching now
 
-1. **The ruling on Zuckerman's motion to dismiss** (D.D.C., Judge Nichols) — the first court decision on any of these disputes.
-2. **The DOE FOIA productions** — each partial response is public once it exists; the Poland and international-policy records are the interesting ones.
-3. **The NRC docketing notice for 05000621** (~December) — unaffected by any of these cases, and the only process that can put a reactor at Maxwell on the ground.
-4. Whether the **Part 57 proposed rule** (and the April 2026 framework under Executive Order 14300) materializes in a form that changes the Maxwell project's licensing path — now that the litigation alternative is closed.
+1. The DOE FOIA productions. Each partial response is public once it exists, and the Poland and international-policy records are the interesting ones.
+2. The NRC docketing notice for 05000621 (~December), unaffected by any of these cases and the only process that can put a reactor at Maxwell on the ground.
+3. Whether the **Part 57 proposed rule** (and the April 2026 framework under Executive Order 14300) materializes in a form that changes the Maxwell project's licensing path, now that the litigation alternative is closed.
 
 ## Primary sources for this post
 
@@ -273,8 +272,8 @@ precedent and no relief.
 | Texas v. NRC (aggregators) | [PacerMonitor](https://www.pacermonitor.com/public/case/56345846/State_of_Texas_et_al_v_US_Nuclear_Regulatory_Commission), [King & Spalding client alert (Jan. 2025)](https://www.kslaw.com/insights/articles/texas-utah-and-small-modular-reactor-smr-developer-launch-lawsuit-alleging-unlawful-regulatory-regime) |
 | 10 CFR § 50.2 (the "Utilization Facility Rule") | [eCFR](https://www.ecfr.gov/current/title-10/chapter-I/part-50/section-50.2) |
 
-**Caveats:** the Zuckerman facts are the parties' litigation
-positions, not findings — the case is at the motion-to-dismiss stage
+Caveats: the Zuckerman facts are the parties' litigation
+positions, not findings; the case is at the motion-to-dismiss stage
 and the company denies the allegations. The Withers complaint is not
 in the free record, so that section relies on the docket and the
 court's own order, and we could not verify from public documents that

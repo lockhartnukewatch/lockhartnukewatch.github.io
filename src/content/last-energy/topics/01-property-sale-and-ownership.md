@@ -72,7 +72,7 @@ deed itself:
 ## The December 2025 listing
 
 On **December 11, 2025**, the entire 94.95 acres went on the market as
-one lot — [MLS #4414881](https://www.austincompass.com/listing/4414881-439-mary-lane-maxwell-tx-78656/)
+one lot — [MLS #4414881](/assets/images/439_Mary_Lane_MLS_4414881.png)
 — at **$3,323,250** (exactly $35,000 an acre), through
 **McAllister & Associates** (agent Charlotte Lipscomb). The listing
 described exactly what a reactor site buyer would want:

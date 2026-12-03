@@ -2,9 +2,8 @@
 title: What are Last Energy's federal court cases all about?
 date: 2026-12-02
 description: "Analysis of the federal cases involving Last Energy and how they relate to the Caldwell county reactor project."
-draft: true
 ---
-Last Energy has been a party to four federal court cases. Most relevant to the Caldwell county reactor project: **a 2024 challenge, in which Last
+Last Energy has been a party to several federal court cases. Most relevant to the Caldwell county reactor project: **a 2024 challenge, in which Last
 Energy was a co-plaintiff with four states, to the legal foundation of
 the NRC's licensing authority**, which the parties stipulated to
 dismiss **with prejudice on December 2, 2026**.

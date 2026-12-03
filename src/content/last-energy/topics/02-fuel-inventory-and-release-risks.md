@@ -59,7 +59,7 @@ NRC:
   bounding analysis: "an individual in the unrestricted area would not
   exceed **1 rem TEDE** following a postulated accident" (REP §3.2.1,
   citing the [proposed 10 CFR
-  57.25](https://www.federalregister.gov/documents/2026-07-16/2026-14341/modernizing-reactor-licensing-safety-oversight-and-siting-practices)).
+  57.25](https://www.federalregister.gov/documents/2026/07/16/2026-14341/modernizing-reactor-licensing-safety-oversight-and-siting-practices)).
   No control-room function or operator action is credited (REP
   §3.2.4).
 - The company's own siting table lists a design-minimum **Exclusion
@@ -94,9 +94,14 @@ steel tube, is roughly **5 tonnes of uranium, ~185 kg of fission
 products, and ~30 kg of plutonium**. That is about 1/16th of the
 ~82-tonne core in a full-power commercial PWR (Callaway: 193 × 423
 kgU) — small compared with a gigawatt plant, by no means small in
-absolute terms: each spent vault would contain several times the 8 kg
-of plutonium the NRC uses as the mass of a single nuclear weapon
-([NRC fact sheet](https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/plutonium)).
+absolute terms: each spent vault would contain several times the IAEA's
+**8 kg "significant quantity" for plutonium** — the approximate amount
+above which the possibility of manufacturing a nuclear explosive
+device cannot be excluded, and the threshold IAEA safeguards use for
+timely detection of diversion
+([IAEA, *Safeguarding Sensitive Nuclear
+Materials*](https://www.iaea.org/sites/default/files/publications/magazines/bulletin/bull35-3/35301052327.pdf);
+INFCIRC/225).
 (The company's answer to the proliferation question is the steel
 itself — "so secure as to eliminate any credible threat of
 unauthorized access, unauthorized transport, or proliferation risk" —
@@ -112,8 +117,8 @@ data](https://nds.iaea.org/sgnucdat/c3.htm) and the half-lives in
 - **Iodine-131** (8.0-day half-life; ~2.9% fission yield): the core
   would hold an equilibrium inventory of **~16 grams, roughly
   70,000 TBq**.
-- **Cesium-137** (30.17-year half-life; ~6.1% fission yield): **~6
-  grams, roughly 18,000 TBq**. These two isotopes are the classic
+- **Cesium-137** (30.17-year half-life; ~6.2% fission yield): **~6 kg,
+  roughly 18,000 TBq**. These two isotopes are the classic
   near-term and long-term fallout drivers of a PWR accident — I-131
   for the first weeks, Cs-137 for decades.
 
@@ -125,10 +130,9 @@ is *claimed* to hold transients "below fuel-damage," i.e., the fuel
 never melts. If that claim is right, there is nothing to release.
 The question is what happens if it is wrong.
 
-The NRC's standard PWR accident source term ([NUREG-
-1465](https://www.nrc.gov/docs/ml0410/ml041040063.pdf); summary table
-in [Blumberg & Lavie, Table
-2](https://inis.iaea.org/records/saw0t-40y88/files/33010771.pdf?download=1))
+The NRC's standard PWR accident source term ([Regulatory Guide 1.183,
+Table 2](https://www.nrc.gov/docs/ml0037/ml003716792.pdf) — the gap-release
+and early in-vessel phases, which complete within about two hours)
 says that if a PWR core is damaged and the fuel stays in the vessel,
 within about two hours **100% of the noble gases (e.g., Xe-133), 40%
 of the iodines, 30% of the alkali metals (e.g., cesium), 5% of the
@@ -144,22 +148,31 @@ If the vault's integrity is lost, there is no second, third, or
 fourth barrier between that 40%-of-iodine / 30%-of-cesium inventory
 and the atmosphere. Using the NRC fractions on our end-of-cycle
 inventories above, a vault breach at the worst time would release on
-the order of **~6 grams of I-131 (~30,000 TBq) and ~2 grams of
+the order of **~6 grams of I-131 (~30,000 TBq) and ~2 kg of
 Cs-137 (~5,500 TBq)**, plus essentially all of the noble gases —
 before any other mitigation. (If the fuel actually melted out of the
-vessel, as at Fukushima, the releases would be larger still; NUREG-
-1465's table is the in-vessel case.)
+vessel, as at Fukushima, the releases would be larger still; [NUREG-
+1465](https://www.nrc.gov/docs/ml0410/ml041040063.pdf)'s tables are the
+in-vessel case.)
 
 Note the scale of the emergency-planning footprint that accompanies
 this: under the company's own design-minimum values (April 2025
 presentation), the EAB and EPZ are **164 feet** — a circle of 164-ft
-radius, under two acres of land. Under the current rules for a
-PWR, the EPZ is the *greater of* 1.33 × the EAB or **10 miles**
-([10 CFR 100.21(e)](https://www.ecfr.gov/current/title-10/chapter-I/part-100/section-100.21));
-the EAB itself is defined as the boundary of a 500-rem whole-body
-prompt dose in the first hour (10 CFR 100.21(b)). The 164-ft numbers
-presumably follow from the [proposed 10 CFR
-Part 57](https://www.federalregister.gov/documents/2026-07-16/2026-14341/modernizing-reactor-licensing-safety-oversight-and-siting-practices)
+radius, under two acres of land. Under current rules, the exclusion
+area boundary is where the whole-body dose in the first two hours
+after a postulated release reaches 25 rem ([10 CFR
+100.11(a)(1)(i)](https://www.ecfr.gov/current/title-10/chapter-I/part-100/section-100.11)),
+the population center must sit at least 1.33 times the distance to
+the low population zone ([10 CFR
+100.21(b)](https://www.ecfr.gov/current/title-10/chapter-I/part-100/section-100.21)),
+and the plume exposure pathway EPZ for a standard light-water
+reactor is typically about **10 miles** in radius ([10 CFR
+50.33(g)(1)](https://www.ecfr.gov/current/title-10/chapter-I/part-50/section-50.33));
+for small reactors under the §50.160 pathway, the plume EPZ shrinks
+to wherever the 96-hour dose is projected to exceed 1 rem (10 CFR
+50.33(g)(2)(i)). The 164-ft numbers presumably follow from the
+[proposed 10 CFR
+Part 57](https://www.federalregister.gov/documents/2026/07/16/2026-14341/modernizing-reactor-licensing-safety-oversight-and-siting-practices)
 MCA framework (1 rem TEDE bounding case), not from current Part 50/100
 practice — and the MCA analysis itself has not been made public.
 
@@ -255,7 +268,7 @@ this — "when subjected to any credible challenge to its integrity:
 from all external or internal forces or events including but not
 limited to mechanical, chemical, thermal, seismic, and environmental
 stresses" — and the NRC's June 2025 letter says it "looks forward to
-future interactions with more comprehensive technical information."
+future interactions on more comprehensive technical information."
 That analysis is not in the record.
 
 The air-cooled side of the design has its own trade-offs, which the
@@ -283,17 +296,20 @@ publish before anyone — including the NRC — can call the risks
    case criteria the REP promised for November 2026 are not public,
    and neither is any accident analysis against the 1 rem TEDE
    criterion ([proposed 10 CFR
-   57.25](https://www.federalregister.gov/documents/2026-07-16/2026-14341/modernizing-reactor-licensing-safety-oversight-and-siting-practices)).
+   57.25](https://www.federalregister.gov/documents/2026/07/16/2026-14341/modernizing-reactor-licensing-safety-oversight-and-siting-practices)).
 3. Containment (vault) structural, seismic, and aging analysis —
    including over the claimed 1,000+ year spent-fuel storage period
    (current plants are analyzed for 60-year design life with
    restarts; nothing in the public record addresses 1,000 years of
    unopened carbon steel).
 4. Emergency planning: current commercial plants owe an emergency plan
-   and a 10-mile (minimum) EPZ ([10 CFR
+   ([10 CFR
    50.47](https://www.ecfr.gov/current/title-10/chapter-I/part-50/section-50.47),
-   [Appendix E to Part 50](https://www.ecfr.gov/current/title-10/chapter-I/part-50/appendix-Appendix%20E%20to%20Part%2050),
-   [10 CFR 100.21](https://www.ecfr.gov/current/title-10/chapter-I/part-100/section-100.21));
+   [Appendix E to Part
+   50](https://www.ecfr.gov/current/title-10/chapter-I/part-50/appendix-Appendix%20E%20to%20Part%2050))
+   and a plume exposure pathway EPZ — typically about 10 miles in
+   radius ([10 CFR
+   50.33(g)(1)](https://www.ecfr.gov/current/title-10/chapter-I/part-50/section-50.33));
    this filing's PSAR marks those "not applicable" pending Part Two.
 5. Spent-fuel disposition — who takes the ~35 tonnes (Caldwell) to
    ~1,000 tonnes (Haskell) of sealed spent fuel out of the ground, or

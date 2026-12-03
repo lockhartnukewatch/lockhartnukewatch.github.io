@@ -148,7 +148,7 @@ Mary Lane parcels to his brother, covered in
 | County recap, October 8, 2026 | [article](https://www.co.caldwell.tx.us/page/article/1294) |
 | County recap, October 22, 2026 | [article](https://www.co.caldwell.tx.us/page/article/1295) |
 | County's own statement of county land-use limits | [PDF](https://caldwellcounty.texas.gov/files/public-documents/proclamations/Data%20Center%20Presentation%20-%20FINAL.pdf) |
-| NRC: the only approval path, docket 05000621, [Federal Register notice of receipt](https://www.federalregister.gov/documents/2026-11-05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization) | [NRC ADAMS](https://www.nrc.gov/docs/ML2629/ML26294A162.html) |
+| NRC: the only approval path, docket 05000621, [Federal Register notice of receipt](https://www.federalregister.gov/documents/2026/11/05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization) | [NRC ADAMS](https://www.nrc.gov/docs/ML2629/ML26294A162.html) |
 | Federal cases involving Last Energy | [CourtListener](https://www.courtlistener.com/docket/69640194/last-energy-inc-v-us-department-of-energy/), [Justia](https://dockets.justia.com/docket/district-of-columbia/dcdce/1:2026cv02837/295479), [DocketNexus](https://docketnexus.com/case/withers-v-last-energy-inc-69158773/) |
 
 Caveats: the sealed minutes for the October 8 and October 22, 2026

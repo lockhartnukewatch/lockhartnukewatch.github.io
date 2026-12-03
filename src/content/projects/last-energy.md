@@ -40,7 +40,7 @@ behind each step:
 | Date | Milestone | Source |
 |---|---|---|
 | **October 20, 2026** | Part One application filed (docket **05000621**) | [ADAMS ML26294A162](https://www.nrc.gov/docs/ML2629/ML26294A162.html) |
-| **November 5, 2026** | Federal Register notice of receipt (91 FR 69895) | [Federal Register](https://www.federalregister.gov/documents/2026-11-05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization) |
+| **November 5, 2026** | Federal Register notice of receipt (91 FR 69895) | [Federal Register](https://www.federalregister.gov/documents/2026/11/05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization) |
 | **November 19, 2026** | NRC accepts the application for docketing; review schedule set | [NRC acceptance letter](/assets/pdf/last-energy-2026-11-19-nrc-acceptance-letter.pdf) |
 | **~December 2026** | Federal Register docketing notice and public hearing announcements (expected) | [our write-up](/last-energy/updates/2026-11-19-nrc-accepts-last-energy-application/) |
 | **TBD** | Mandatory local public hearing (contested hearing possible) | [our write-up](/last-energy/updates/2026-11-19-nrc-accepts-last-energy-application/) |
@@ -114,7 +114,7 @@ website. The NRC's review has not independently verified them.
   ([copy](/assets/pdf/last-energy-2026-10-20-lwa-transmittal-letter.pdf)).
 - The application is **docket 05000621** ([acceptance
   letter](/assets/pdf/last-energy-2026-11-19-nrc-acceptance-letter.pdf),
-  [FR notice of receipt](https://www.federalregister.gov/documents/2026-11-05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization)).
+  [FR notice of receipt](https://www.federalregister.gov/documents/2026/11/05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization)).
   The NRC's [project page](https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/last-energy-inc-caldwell-site-caldwell-county-texas)
   and [pre-application page](https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/last-energy)
   are now live; we're watching them, and the Federal Register, for

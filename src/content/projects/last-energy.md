@@ -24,11 +24,13 @@ Last Energy advertises its micro-scale [pressurized water reactor](https://en.wi
 
 While many PWRs have a great operational track record, reactors of this design also include Three-Mile Island and Fukushima. Last Energy's reactor has no track record at all. It's a new experiment being dropped on Maxwell. We call this out to highlight the very real risks of what could go wrong here. Last Energy's reactor runs on the same kind of fuel, produces the same kinds of waste, and has the same kinds of risks in a meltdown or containment breach.
 
-Unlike classic PWRs, Last Energy's design plan claims a "defense-in-depth", without clearly explaining how. It seems to rely entirely on thermal conduction through the steel cylinder cask to the outside atmosphere for cooling. This assumes, of course, the steel does not degrade and lose this thermal conductive capacity over time, and is not overwhelmed with more heat than it can dissipate.
+Unlike classic PWRs, Last Energy's design calls for small, hermetically-sealed and self-contained single-use steel cylinders which produce heat for 6 years. After that 6 years, the reactor is spent and swapped out for a new one. The old reactors are kept on site indefinitely.
 
-It also seems that Last Energy will not be maintaining these reactors. Part of Last Energy's pitch, is that the cylinders remain sealed forever, and would be kept on site forever. When one is spent, they pop in a new can and set the old one aside. In other words, it seems that Last Energy will be turning Maxwell into a permanent radioactive waste dump.
+**In other words, it seems that Last Energy would turn Maxwell into a permanent radioactive waste dump.**
 
-We use the qualifier "seems" a lot here, because we're left filling a lot of blanks. Last Energy has redacted almost all of the important technical details about this reactor from their NRC filings. Very little is known about how the hermetically sealed reactor will operate, how a [SCRAM](https://en.wikipedia.org/wiki/Scram) or emergency shutdown will work, or how integrity of the cask will be assured over the many thousands of years of half-life of the radioactive materials inside.
+Last Energy claims a "defense-in-depth" design, without clear supporting facts we've been able to find. Safety of the design in the NRC disclosures so far seems to assume thermal conduction through the steel cylinder cask to the outside atmosphere for cooling will be enough to prevent a runaway reaction and meltdown. This assumes, of course, the steel does not degrade and lose its thermal conductive capacity over time, and is not overwhelmed with more heat than it can dissipate at any point in time.
+
+We use the qualifier "seems" a lot here, because we're left filling a lot of blanks. Last Energy has redacted almost all of the important technical details about this reactor from their NRC filings. Very little is known about how the hermetically sealed reactor will operate, how a [SCRAM](https://en.wikipedia.org/wiki/Scram) or emergency shutdown will work, or how integrity of the casks will be assured over the many thousands of years of half-life of the radioactive materials inside.
 
 ## What can the community do about it?
 

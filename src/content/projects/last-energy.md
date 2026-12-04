@@ -24,7 +24,7 @@ Last Energy advertises its micro-scale [pressurized water reactor](https://en.wi
 
 While many PWRs have a great operational track record, reactors of this design also include Three-Mile Island and Fukushima. Last Energy's reactor has no track record at all. It's a new experiment being dropped on Maxwell. We call this out to highlight the very real risks of what could go wrong here. Last Energy's reactor runs on the same kind of fuel, produces the same kinds of waste, and has the same kinds of risks in a meltdown or containment breach.
 
-Unlike classic PWRs, Last Energy's design seems to have no defense-in-depth. It seems to rely entirely on thermal conduction through the steel cylinder cask to the outside atmosphere for cooling. This assumes, of course, the steel does not degrade and lose this thermal conductive capacity over time, and is not overwhelmed with an impulse of more heat than it can dissipate.
+Unlike classic PWRs, Last Energy's design plan claims a "defense-in-depth", without clearly explaining how. It seems to rely entirely on thermal conduction through the steel cylinder cask to the outside atmosphere for cooling. This assumes, of course, the steel does not degrade and lose this thermal conductive capacity over time, and is not overwhelmed with more heat than it can dissipate.
 
 It also seems that Last Energy will not be maintaining these reactors. Part of Last Energy's pitch, is that the cylinders remain sealed forever, and would be kept on site forever. When one is spent, they pop in a new can and set the old one aside. In other words, it seems that Last Energy will be turning Maxwell into a permanent radioactive waste dump.
 

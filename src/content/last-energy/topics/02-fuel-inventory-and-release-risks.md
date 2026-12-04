@@ -2,6 +2,9 @@
 title: What's Inside the Steel Can? PWR-20 Fuel, Decay Heat, and Release Risks
 draft: true
 ---
+
+**Note: If you managed to find this... this topic is still in draft -- I haven't checked all the math out. Will take the wraps off when it's ready!**
+
 **Disclaimer: everything in this post is an educated guess by a non-subject matter expert.** Last Energy has not published
 the PWR-20's core design, fuel inventory, decay-heat system, accident
 analysis, or containment-failure analysis. Its October 2026 filing
@@ -14,7 +17,7 @@ fuel type, vault dimensions, and a no-refueling scheme. From these, it is possib
 
 We're filling in the blanks with a slightly educated guess, due to the lack of transparency on this project. Our collective health and safety is at stake here. We should be considering what could possibly go wrong with this project, and what those impacts could be.
 
-Hopefull when Part Two is filed by Last Energy, these blanks can be filled in with more certainty. If they're not redacted under NDA.
+Hopefully, when Part Two is filed by Last Energy, these blanks can be filled in with more certainty — if the analyses aren't withheld from the public record as proprietary or safeguards information under 10 CFR Part 2.
 
 ## What we know
 
@@ -85,15 +88,15 @@ therefore hold roughly:
 | Uranium (heavy metal) | **~5.1 tonnes** | 12 × 423 kgU (Callaway FSAR) |
 | Uranium dioxide fuel | ~5.8 tonnes | UO2 = 1.13 × uranium mass |
 | U-235 as loaded (<4.95%) | ~250 kg | enrichment × total U |
-| Energy per 6-year core | ~175 GWd | 80 MWth × 6 years |
+| Energy per 6-year core | ~175 GWd | 80 MWth × 6 years, assuming full power throughout (100% capacity factor; ~158 GWd at a 90% factor) |
 | Fissions per core | ~4.7×10²⁶ | 175 GWd ÷ [200 MeV/fission](https://world-nuclear.org/information-library/nuclear-fuel-cycle/introduction/physics-of-nuclear-energy) |
 | Fission products created | **~185 kg** | ~235 g per 6×10²³ fissions |
-| U-235 remaining at end of cycle | ~95 kg | loaded minus fissioned |
-| Plutonium bred | **~30 kg** | scaled from NRC: a 1,000 MWe PWR makes ~240 kg/yr ([NRC fact sheet](https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/plutonium)) |
+| U-235 remaining at end of cycle | ~100 kg | ~250 kg loaded minus ~150 kg fissioned (a single-batch core burns mostly U-235) |
+| Plutonium bred | **~40 kg** | NRC fact sheet: U.S. spent fuel holds ~1% plutonium by weight; at ~34 GWd/tU, ~0.7% of the ~5.1 tU ([NRC fact sheet](https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/plutonium)) |
 
 So at the end of each six-year cycle, sealed inside a 10-ft-diameter
 steel tube, is roughly **5 tonnes of uranium, ~185 kg of fission
-products, and ~30 kg of plutonium**. That is about 1/16th of the
+products, and ~40 kg of plutonium**. That is about 1/16th of the
 ~82-tonne core in a full-power commercial PWR (Callaway: 193 × 423
 kgU) — small compared with a gigawatt plant, by no means small in
 absolute terms: each spent vault would contain several times the IAEA's
@@ -111,6 +114,8 @@ and the proposed Part 57 applicability criterion that the fissile
 inventory is "well below the 10 metric ton limit," REP §3.2.1. Both are
 disclosed claims; neither has been analyzed publicly.)
 
+The core's specific power is ~16 kW per kg of uranium (80 MWth ÷ 5.1 tU) — about half a large PWR's 35–40 kW/kgU — which is consistent with a six-year no-refuel cycle. The implied end-of-cycle burnup of ~34 GWd per tonne of uranium, from a single batch of sub-4.95% fuel, is on the high side but within reach (it needs an initial enrichment near the top of the LEU range), so the single-load scheme is physically plausible even if aggressive.
+
 Two concrete inventory examples, at end of a 6-year cycle (our
 calculation from [IAEA fission-yield
 data](https://nds.iaea.org/sgnucdat/c3.htm) and the half-lives in
@@ -120,9 +125,12 @@ data](https://nds.iaea.org/sgnucdat/c3.htm) and the half-lives in
   would hold an equilibrium inventory of **~16 grams, roughly
   70,000 TBq**.
 - **Cesium-137** (30.17-year half-life; ~6.2% fission yield): **~6 kg,
-  roughly 18,000 TBq**. These two isotopes are the classic
+  roughly 20,000 TBq**. These two isotopes are the classic
   near-term and long-term fallout drivers of a PWR accident — I-131
-  for the first weeks, Cs-137 for decades.
+  for the first weeks, Cs-137 for decades. As a scale check, a ~3,400-MWt
+  commercial PWR core in equilibrium holds roughly 3,000 PBq (3 EBq) of
+  I-131 — about 40 times this vault's inventory, exactly the power
+  ratio — so these estimates are on the right order of magnitude.
 
 ## If the vault failed, what gets out? (our estimate)
 
@@ -151,7 +159,7 @@ fourth barrier between that 40%-of-iodine / 30%-of-cesium inventory
 and the atmosphere. Using the NRC fractions on our end-of-cycle
 inventories above, a vault breach at the worst time would release on
 the order of **~6 grams of I-131 (~30,000 TBq) and ~2 kg of
-Cs-137 (~5,500 TBq)**, plus essentially all of the noble gases —
+Cs-137 (~6,000 TBq)**, plus essentially all of the noble gases —
 before any other mitigation. (If the fuel actually melted out of the
 vessel, as at Fukushima, the releases would be larger still; [NUREG-
 1465](https://www.nrc.gov/docs/ml0410/ml041040063.pdf)'s tables are the
@@ -203,11 +211,12 @@ replaced, not refueled, and the old one stays.
   material**" — yet it also says there is "no provision for access or
   maintenance to the interior." How material is added to something
   you can never open is not explained anywhere in the public record.
-- A spent core keeps making heat: ~160 kW a week after shutdown,
-  hundreds of kilowatts for years (from ~185 kg of fission products;
+- A spent core keeps making heat: ~320 kW a week after shutdown,
+  hundreds of kilowatts for the first weeks-to-months and tens of
+  kilowatts for the first years (from ~185 kg of fission products;
   the decay-heat curve is in the next section). A steel tube that must
-  reject hundreds of kilowatts of decay heat, unopened, for over a
-  millennium, in a Texas climate with [site bounding dry-bulb
+  reject that heat unopened, for over a millennium, in a Texas
+  climate with [site bounding dry-bulb
   temperatures of 115–140°F](https://www.nrc.gov/docs/ML2509/ML25098A018.pdf),
   is a corrosion and structural-aging problem that no public document
   has yet addressed.
@@ -221,37 +230,45 @@ Fuel"](http://large.stanford.edu/courses/2014/ph241/ng2/docs/nutt.pdf);
 [Wikipedia,
 "Decay
 heat"](https://en.wikipedia.org/wiki/Decay_heat)): **6.5% of thermal
-power at shutdown, 1.5% after an hour, 0.4% after a day, 0.2% after a
+power at shutdown, 1.5% after an hour, 0.6% after a day, 0.4% after a
 week.** For 80 MWth that is:
 
 | Time after shutdown | Decay heat | Heat flux over the whole vault (~190 m²) |
 |---|---|---|
 | Shutdown | **~5.2 MW** | ~27 kW/m² |
 | 1 hour | ~1.2 MW | ~6.3 kW/m² |
-| 1 day | ~320 kW | ~1.7 kW/m² |
-| 1 week | ~160 kW | ~0.8 kW/m² |
+| 1 day | ~480 kW | ~2.5 kW/m² |
+| 1 week | ~320 kW | ~1.7 kW/m² |
 
 The vault's outer surface is a 10-ft × 60-ft cylinder: about 2,040
 ft², or **~190 m²**. The company's stated path for removing this heat
 is passive — "from the fuel through steel containment to the
 environment" (REP §2.1). But air, moving by natural convection and
-radiation only, carries heat at a few watts per square meter per
-kelvin of temperature difference — at most on the order of 25 W/m² per
-kelvin even when the surface is extremely hot. To passively reject
-**5.2 MW through 190 m²** would therefore require the steel surface to
-run **at least ~1,100 K hotter than the ambient air in the most
-favorable case** — at or above the melting point of carbon steel
-(~1,370–1,425°C) — in the first moments after a shutdown, and several
-thousand kelvin hotter if the heat transfer is less efficient. (After
-a week, by contrast, 160 kW is unremarkable: ~0.8 kW/m² needs only a
-modest temperature difference.) Even the
+radiation only, carries heat at a few to a few-tens of watts per
+square meter per kelvin of temperature difference. To passively reject
+**5.2 MW through 190 m²** (~27 kW/m²) would therefore require the
+steel's outer surface to run **roughly 600–700°C in the first moments
+after a shutdown** — far beyond any carbon-steel design basis
+(allowables typically end around 350–400°C, and oxidation accelerates
+sharply above ~550°C). The heat conducted through the 2-ft wall at
+that flux would put the inner surface — the actual containment
+boundary — several hundred kelvin higher still. (After a week, by
+contrast, 320 kW is unremarkable: ~1.7 kW/m² needs only a modest
+temperature difference.) Even the
 1-hour case (1.2 MW) puts the surface at hundreds of degrees, where
 steel's strength is badly degraded.
 
 That is not a verdict — it is a check against the public statements.
-It does mean that **as described so far, the first hours after a
-shutdown cannot be handled by the bare vault surface alone.** The
-design will need, and no document has yet described, one or more of:
+The vault's own thermal inertia is a real mitigant: nearly 1,000
+tonnes of steel can absorb the first day's ~70–85 GJ of decay heat with
+only a ~150–180 K temperature rise, and the decay heat falls roughly
+fourfold in the first hour. So the honest concern is not that the bare
+surface is overwhelmed in the first minutes — it is (i) how heat
+reaches the wall at all once the pumped primary circulation stops, and
+(ii) the multi-month steady state, in which several hundred kilowatts
+of decay heat, and the several-hundred-degree surface needed to shed it
+passively, must persist for years. The design will need, and no
+document has yet described, one or more of:
 
 - a much larger heat-rejection surface (fins or a tower — 10+ times
   the bare vault's ~190 m², i.e., on the order of 1,500–2,500 m²,
@@ -325,7 +342,7 @@ case: one barrier, passive everything, no operators, no refueling, and
 the steel can is the whole argument. That argument is checkable. As
 of today it is checked by a single page of design criteria and
 nothing more — and the parts of it that are hardest to believe (the
-first hours of decay heat, the 1,000-year vault life, the 164-ft EPZ)
+decay-heat path from fuel to wall, the multi-year steady-state heat rejection, the 1,000-year vault life, the 164-ft EPZ)
 are precisely the parts with no public analysis yet. Every estimate
 above is ours, reproducible from the linked inputs; when the company's
 own numbers appear in Part Two, this page should be the first thing

@@ -2,14 +2,10 @@
 name: "Last Energy, Maxwell, Texas"
 description: "Last Energy filed for a limited work authorization to begin construction of its PWR-20 microreactor (20 MWe) at a 44-acre site near Maxwell, Caldwell County, about 10 miles from Lockhart. This page covers what the NRC application says, and what it doesn't."
 ---
-A nuclear project is now in the works in Central Texas, about ten
-miles from Groves: **Last Energy Inc.**, a privately held Austin (and
-D.C.) company, has applied to the NRC for permission to begin
+**Last Energy Inc.**, a privately held Austin company, has applied to the NRC for permission to begin
 constructing a **20-megawatt PWR-20 "microreactor"** on a 44-acre
 property at **439 Mary Lane in the unincorporated community of
 Maxwell, Caldwell County**, roughly ten miles northwest of Lockhart.
-
-Unlike [Oklo's Groves](/oklo/) project, this reactor is targeted specifically to power the surrounding data centers in the area. Without those data centers, there is no demand for this reactor.
 
 <figure class="site-map">
   <iframe
@@ -20,6 +16,46 @@ Unlike [Oklo's Groves](/oklo/) project, this reactor is targeted specifically to
   <figcaption>The proposed site, 439 Mary Lane, Maxwell, Caldwell County, the address in the NRC application, at the corner of Highway 142 and Mary Lane in east Maxwell. <a href="https://www.openstreetmap.org/?mlat=29.8830072&amp;mlon=-97.7774673#map=15/29.8830072/-97.7774673">Open in OpenStreetMap</a> (map data © OpenStreetMap contributors).</figcaption>
 </figure>
 
+## Why we're concerned
+
+Unlike [Oklo's Groves](/oklo/) project, this Last Energy reactor would generate electric power for the surrounding data center projects in the immediate area. Without those data centers, there is no demand for this reactor.
+
+Last Energy advertises its micro-scale [pressurized water reactor](https://en.wikipedia.org/wiki/Pressurized_water_reactor) (PWR) design as maintenance-free: it's a hermetically-sealed steel cylinder containing the same low-enriched uranium (LEU) fuel rods used in commercial large-scale power reactors.
+
+While many PWRs have a great operational track record, reactors of this design also include Three-Mile Island and Fukushima. Last Energy's reactor has no track record at all. It's a new experiment being dropped on Maxwell. We call this out to highlight the very real risks of what could go wrong here. Last Energy's reactor runs on the same kind of fuel, produces the same kinds of waste, and has the same kinds of risks in a meltdown or containment breach.
+
+Unlike classic PWRs, Last Energy's design seems to have no defense-in-depth. It seems to rely entirely on thermal conduction through the steel cylinder cask to the outside atmosphere for cooling. This assumes, of course, the steel does not degrade and lose this thermal conductive capacity over time, and is not overwhelmed with an impulse of more heat than it can dissipate.
+
+It also seems that Last Energy will not be maintaining these reactors. Part of Last Energy's pitch, is that the cylinders remain sealed forever, and would be kept on site forever. When one is spent, they pop in a new can and set the old one aside. In other words, it seems that Last Energy will be turning Maxwell into a permanent radioactive waste dump.
+
+We use the qualifier "seems" a lot here, because we're left filling a lot of blanks. Last Energy has redacted almost all of the important technical details about this reactor from their NRC filings. Very little is known about how the hermetically sealed reactor will operate, how a [SCRAM](https://en.wikipedia.org/wiki/Scram) or emergency shutdown will work, or how integrity of the cask will be assured over the many thousands of years of half-life of the radioactive materials inside.
+
+## What can the community do about it?
+
+This project is in its preliminary stages and just getting started. The ink is barely dry on the land sale for the site. There is still time to act!
+
+### NRC hearings and contacts
+
+Based on the [NRC's acceptance letter](/assets/pdf/last-energy-2026-11-19-nrc-acceptance-letter.pdf) for the initial phase of the project, the NRC should soon publish a notice about the application with "opportunities for public participation in the mandatory and contested hearings on the application". This is where the community is supposed to be able to ask questions and voice concerns before any construction begins.
+
+The NRC has a main page for the [Last Energy Caldwell County project](https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/pre-app-activities/last-energy). We've subscribed there for updates on the project, we'll be watching for the notice for hearings, which we'll absolutely be requesting and sharing details on when we know more.
+
+If you are concerned about this project, you don't have to wait for the hearing. Contact the NRC lead project manager listed on the main page, and use their [contact form](https://www.nrc.gov/about-nrc/organization-functions/office-of-public-affairs/contact-a-public-affairs-officer).
+
+### Local, County, State and US Officials
+
+NRC licenses nuclear reactors at the federal level, but a reactor operator is still accountable to local, county, state and other federal jurisdictions: public safety, fire codes, argicultural and environmental impacts. It's all connected.
+
+Bring this project up at city council meetings and county commissioner's court sessions. Call your state and US representatives.
+
+## Who is Last Energy?
+
+Last Energy grew out of the **Energy Impact Center**, the research institute Bret Kugelmass started in 2017 ([company history](https://www.lastenergy.com/about); the company's NRC filing says the Delaware corporation was established in 2018, and [Wikipedia](https://en.wikipedia.org/wiki/Last_Energy) says founded 2019). Its board includes **Jed McCaleb** (Ripple co-founder, founder of the Vast space station) and **Luke Nosek** (PayPal co-founder); it raised a $100M+ Series C in December 2025 ([TechCrunch](https://techcrunch.com/2025/12/16/nuclear-startup-last-energy-raises-100m-for-its-steel-encased-micro-reactor/), [The Mixed Times](https://www.mixedtimes.com/news/the-nuclear-startup-suing-the-nrc-is-asking-for-a-permit)).
+
+Lots of big-tech connections. Public NRC filings list the company's address in Austin, Texas.
+
+## What is the timeline?
+
 The application, filed **October 20, 2026** ([NRC ADAMS
 ML26294A162](https://www.nrc.gov/docs/ML2629/ML26294A162.html)),
 requests a Class 103 construction permit for commercial electric
@@ -29,23 +65,21 @@ Authorization](https://www.ecfr.gov/current/title-10/chapter-I/part-50/subpart-A
 (LWA), a preliminary permit that, if granted, would allow the company
 to install the reactor's permanent foundation: a steel liner, nine
 driven steel piles, and bentonite grout. **No reactor and no
-radioactive material are authorized yet.** Full construction would come
-in a second application with its own review. We have a plain-English
-write-up of how the LWA mechanism works in [What is a Limited Work
+radioactive material are authorized yet.** Full construction will come
+after a second application with its own review. More in [What is a Limited Work
 Authorization?](/last-energy/topics/00-what-is-a-limited-work-authorization/).
 
 The NRC [accepted the application for
-docketing on November 19, 2026](/last-energy/updates/2026-11-19-nrc-accepts-last-energy-application/)
-and set a review schedule. Here is the timeline, with the document
-behind each step:
+docketing on November 19, 2026](/last-energy/updates/2026-12-03-nrc-accepts-last-energy-application/)
+and set a review schedule:
 
 | Date | Milestone | Source |
 |---|---|---|
 | **October 20, 2026** | Part One application filed (docket **05000621**) | [ADAMS ML26294A162](https://www.nrc.gov/docs/ML2629/ML26294A162.html) |
 | **November 5, 2026** | Federal Register notice of receipt (91 FR 69895) | [Federal Register](https://www.federalregister.gov/documents/2026/11/05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization) |
-| **November 19, 2026** | NRC accepts the application for docketing; review schedule set | [NRC acceptance letter](/assets/pdf/last-energy-2026-11-19-nrc-acceptance-letter.pdf) |
-| **~December 2026** | Federal Register docketing notice and public hearing announcements (expected) | [our write-up](/last-energy/updates/2026-11-19-nrc-accepts-last-energy-application/) |
-| **TBD** | Mandatory local public hearing (contested hearing possible) | [our write-up](/last-energy/updates/2026-11-19-nrc-accepts-last-energy-application/) |
+| **November 19, 2026** | NRC accepts the application for docketing; review schedule set | [NRC acceptance letter](/assets/pdf/last-energy-2026-12-03-nrc-acceptance-letter.pdf) |
+| **~December 2026** | Federal Register docketing notice and public hearing announcements (expected) | [NRC acceptance Letter](/assets/pdf/last-energy-2026-11-19-nrc-acceptance-letter.pdf) |
+| **TBD** | Mandatory local public hearing (contested hearing possible) | [NRC acceptance Letter](/assets/pdf/last-energy-2026-11-19-nrc-acceptance-letter.pdf) |
 | **September 2027** | Draft safety evaluation report and draft environmental review document (NRC target) | [NRC project page](https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/last-energy-inc-caldwell-site-caldwell-county-texas) |
 | **December 2027** | Final safety evaluation and final environmental review document (NRC target) | [NRC project page](https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/last-energy-inc-caldwell-site-caldwell-county-texas) |
 | **January 2028** | NRC decision on the LWA | [NRC acceptance letter](/assets/pdf/last-energy-2026-11-19-nrc-acceptance-letter.pdf) |
@@ -80,9 +114,7 @@ website. The NRC's review has not independently verified them.
   refueling: each core is fueled for roughly six years, then a *new
   nuclear island with fresh fuel is installed*; the old one stays
   where it is, sealed ([engagement plan,
-  §2.2](https://www.nrc.gov/docs/ML2621/ML26217A115.pdf)). What that
-  means for fuel, waste, and risk is covered in [our FAQ topic on
-  it](/last-energy/topics/02-fuel-inventory-and-release-risks/).
+  §2.2](https://www.nrc.gov/docs/ML2621/ML26217A115.pdf)).
 - Air cooling: closed-cycle, with no river or cooling pond; the heat
   sink is "the atmosphere" ([engagement
   plan](https://www.nrc.gov/docs/ML2621/ML26217A115.pdf); the April
@@ -131,19 +163,8 @@ website. The NRC's review has not independently verified them.
   required contents of a PSAR are set by [10
   CFR 50.34](https://www.ecfr.gov/current/title-10/chapter-I/part-50/subpart-A/section-50.34)).
 
-## Company background and adjacent projects
+## Adjacent projects
 
-- Last Energy grew out of the **Energy Impact Center**, the research
-  institute Bret Kugelmass started in 2017 ([company
-  history](https://www.lastenergy.com/about); the company's NRC
-  filing says the Delaware corporation was established in 2018, and
-  [Wikipedia](https://en.wikipedia.org/wiki/Last_Energy) says founded
-  2019). Its board includes **Jed McCaleb** (Ripple co-founder,
-  founder of the Vast space station) and **Luke Nosek** (PayPal
-  co-founder); it raised a $100M+ Series C in December 2025
-  ([TechCrunch](https://techcrunch.com/2025/12/16/nuclear-startup-last-energy-raises-100m-for-its-steel-encased-micro-reactor/),
-  [The Mixed Times](https://www.mixedtimes.com/news/the-nuclear-startup-suing-the-nrc-is-asking-for-a-permit)).
-  It is privately held, with no SEC filings.
 - Its 5 MWe **PWR-5 pilot** at Texas A&M-RELLIS in Bryan, Texas is
   under construction, selected for the [DOE New Reactor Pilot
   Program](https://www.energy.gov/articles/department-energy-announces-initial-selections-new-reactor-pilot-program)
@@ -152,7 +173,7 @@ website. The NRC's review has not independently verified them.
   The company calls it "physically identical to PWR-20, scaled to 5
   MW."
 - Don't conflate Last Energy with Aalo Atomics, a separate Austin
-  company that was building a *non-nuclear* liquid-sodium test
+  company that was trying to build a *non-nuclear* liquid-sodium test
   facility in Caldwell County, which [the county halted over missing
   permits](https://post-register.com/county-halts-work-on-aalo-testing-facility/).
   The local news stories about Caldwell resident opposition so far

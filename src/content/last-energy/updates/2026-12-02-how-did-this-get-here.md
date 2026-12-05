@@ -110,28 +110,6 @@ Until a county, or anyone else, puts a development agreement or
 abatement for this site in front of the Commissioners Court, the local
 record stays exactly as we found it: **no item, no vote, no approval.**
 
-## Where the federal court records are (for completeness)
-
-No local court (district court, county court at law, or justice of the
-peace) has any case on this project. The company's public court
-filings are all federal and none of them concerns local approval:
-
-- [Last Energy, Inc. v. U.S. Department of Energy, 1:25-cv-00431
-  (D.D.C.)](https://www.courtlistener.com/docket/69640194/last-energy-inc-v-us-department-of-energy/),
-  a FOIA case over DOE records
-- [Zuckerman v. Last Energy, Inc., 1:2026-cv-02837
-  (D.D.C.)](https://dockets.justia.com/docket/district-of-columbia/dcdce/1:2026cv02837/295479),
-  a contract suit against the company
-- [Withers v. Last Energy, Inc., 8:24-cv-02162 (M.D.
-  Fla.)](https://docketnexus.com/case/withers-v-last-energy-inc-69158773/),
-  a declaratory-judgment case
-
-The one local-court matter touching this land is not about the project
-at all: the 2017 **probate** of Maxwell resident Spurgeon Bruce
-Strandtmann (Cause No. 10233), through which the 2019 deed moved the
-Mary Lane parcels to his brother, covered in
-[Who Owns the Land?](/last-energy/topics/01-property-sale-and-ownership/).
-
 ## Primary sources for this post
 
 | Document | Link |

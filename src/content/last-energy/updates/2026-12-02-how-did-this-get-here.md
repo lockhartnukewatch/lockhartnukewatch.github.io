@@ -2,13 +2,12 @@
 title: The county never voted on the Maxwell reactor
 date: 2026-12-02
 description: "Did the Caldwell County Commissioners Court ever vote on Last Energy's Maxwell reactor? We pulled every public minute and agenda since October 2025, and no one has voted. Here is what the court actually did approve in Maxwell, and why no local vote is legally required."
-draft: true
 ---
-A natural question when a nuclear reactor is filed for an unincorporated
+A natural question when a nuclear reactor project proposal is filed for an unincorporated
 community ten miles from your town: **did the county vote on it?** We
 pulled the public record and the short answer is **no: there is no
 Commissioners Court action on Last Energy's Maxwell reactor anywhere in
-the record.** The project never came before the court, so no
+the record.** As far as we can tell, the project never came before the court, so no
 commissioner has approved it or voted on it.
 
 ## What we reviewed

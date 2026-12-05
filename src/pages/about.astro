@@ -70,6 +70,10 @@ const CONTACT_EMAIL = 'contact@lockhartnuke.watch';
       What else do you wish you knew about this Lockhart nuclear reactor? Email: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> with your questions and concerns. All we have is each other.
     </p>
     <h2>About the author</h2>
+    <figure class="author-figure">
+      <img src="/assets/images/vault-boy.png" alt="VaultBoy: a cartoon vault-dweller with a beard giving a thumbs-up" width="300" loading="lazy" />
+      <figcaption>VaultBoy<sup><a href="#src-vaultboy">[1]</a></sup></figcaption>
+    </figure>
     <p>Well, it ain't about me, darlin'.</p>
     <p>
       When I (the author) discovered this project, Groves seemed so far
@@ -96,5 +100,34 @@ const CONTACT_EMAIL = 'contact@lockhartnuke.watch';
       here. And when I looked into it... I was shocked.
     </p>
     <p>Don't mess with Texas.</p>
+    <p class="footnote" id="src-vaultboy">[1] Image: "Vault Boy Beard Edition" by <a href="https://www.newgrounds.com/art/view/aidanp/vault-boy-beard-edition" target="_blank" rel="noopener">aidanp on Newgrounds</a>, free to use/share per the artist's listing.</p>
   </article>
 </BaseLayout>
+
+<style>
+  figure.author-figure {
+    margin: 1.5rem 0;
+  }
+  figure.author-figure img {
+    display: block;
+    max-width: 240px;
+    width: 100%;
+    height: auto;
+  }
+  figure.author-figure figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.85em;
+    color: var(--muted);
+    font-style: italic;
+  }
+  .footnote {
+    margin-top: 2rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--rule);
+    font-size: 0.8em;
+    color: var(--muted);
+  }
+  .footnote sup a {
+    text-decoration: none;
+  }
+</style>

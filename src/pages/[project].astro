@@ -17,11 +17,20 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+// Projects without update entries (e.g. General Matter, still in setup)
+// skip the feed section entirely rather than rendering an empty list.
+const hasUpdates = (await getCollection('updates')).some(
+  (e) => e.id.startsWith(`${entry.id}/`) && !e.data.draft,
+);
 ---
 
 <BaseLayout title={entry.data.name} description={entry.data.description}>
   <h1>{entry.data.name}</h1>
   <Content />
-  <h2>Updates</h2>
-  <UpdateFeed project={entry.id} />
+  {hasUpdates && (
+    <>
+      <h2>Updates</h2>
+      <UpdateFeed project={entry.id} />
+    </>
+  )}
 </BaseLayout>

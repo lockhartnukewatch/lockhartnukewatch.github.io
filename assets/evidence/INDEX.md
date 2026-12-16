@@ -1,10 +1,18 @@
 # Evidence index: primary-source verification
 
 This directory holds archived copies of the primary and secondary sources cited
-on the [following the money](/last-energy/topics/06-following-the-money/) and
-[records requests](/last-energy/topics/07-records-requests/) pages. Files were
-retrieved December 6, 2026. Where a source page can change or disappear, the
-archived copy here is the durable record; the live URL is listed alongside.
+on the [following the money](/last-energy/topics/06-following-the-money/),
+[records requests](/last-energy/topics/07-records-requests/), and
+[General Matter project](/general-matter/) pages. Files were retrieved
+December 6 and December 16, 2026. Where a source page can change or disappear,
+the archived copy here is the durable record; the live URL is listed alongside.
+
+## General Matter / TANEO documents (primary: state and federal sources)
+
+| File | What it is | Live URL |
+|---|---|---|
+| `pdf/tandf-grant-announcements-2026-12-09.pdf` | The governor's office TANDF first-round grant announcements PDF (133 KB), including the General Matter entry: up to $6,307,533, "Texas Uranium Enrichment Facility (TUEF)," location "Unincorporated Caldwell County." | [content.govdelivery.com](https://content.govdelivery.com/attachments/TXGOV/2026/12/09/file_attachments/3890118/TANDF%20Annoucements.pdf) |
+| `pdf/taneo-strategic-plan-2026-12-01.pdf` | TANEO's first two-year strategic plan (2.1 MB), including the fuel-cycle priority area and the note that no fuel-cycle applicant had a docketed NRC license application at application time. | [gov.texas.gov](https://gov.texas.gov/uploads/files/general/TANEO_Strategic_Plan_FINAL.pdf) |
 
 ## Court records (primary: RECAP / CourtListener)
 

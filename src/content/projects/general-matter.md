@@ -7,7 +7,7 @@ description: "General Matter, the Peter Thiel-backed enrichment startup, won up 
 January 2024, headquartered in Los Angeles with an engineering office in San
 Francisco. Its CEO, **Scott Nolan**, is a Founders Fund partner and a former
 early SpaceX employee; the company's board includes **Peter Thiel**, and former
-Senator **John Kerry** has been reported as an adviser/backer. The company's
+Senator **John Kerry** has been reported as an adviser. The company's
 flagship project is a $1.5 billion LEU/HALEU enrichment plant on 100 leased
 acres of the Department of Energy's former Paducah Gaseous Diffusion Plant site
 in McCracken County, Kentucky.
@@ -18,8 +18,7 @@ Nuclear Development Fund (TANDF) for early development of a **"Texas Uranium
 Enrichment Facility" (TUEF)** in **unincorporated Caldwell County**. No site
 has been named, no NRC application for a Texas facility exists yet, and the
 state's own grant document says General Matter "is considering the development"
-of TUEF. This page tracks what the company has said and filed, and what remains
-unknown.
+of TUEF.
 
 The state's grant announcement and TANEO's strategic plan are archived at
 [/assets/pdf/tandf-grant-announcements-2026-12-09.pdf](/assets/pdf/tandf-grant-announcements-2026-12-09.pdf)
@@ -50,47 +49,40 @@ government's $900 million HALEU purchase order to General Matter (January
 2026) is "a national security priority." The company cites the same purchase
 order in support of its Paducah plant.
 
-Two context points from the state's own [strategic plan](https://gov.texas.gov/uploads/files/general/TANEO_Strategic_Plan_FINAL.pdf)
-(December 1, 2026): TANEO's fuel-cycle priority says the state will "build an
-in-state fuel cluster anchored by enrichment and linked to conversion,
-deconversion, and the state's existing uranium recovery industry," and the plan
-records that **no fuel-cycle applicant had a license application docketed with
-the NRC at the time of application**. That is why fuel-cycle projects were
-confined to the development program. General Matter's only docketed NRC
-application is for Paducah, Kentucky.
+The state's own [strategic plan](https://gov.texas.gov/uploads/files/general/TANEO_Strategic_Plan_FINAL.pdf)
+(December 1, 2026) says TANEO will "build an in-state fuel cluster anchored by
+enrichment and linked to conversion, deconversion, and the state's existing
+uranium recovery industry," and records that **no fuel-cycle applicant had a
+license application docketed with the NRC at the time of application**. That is
+why fuel-cycle projects were confined to the development program.
 
-## The NRC record so far (and why the Kentucky filing matters here)
+## The NRC record so far
 
 General Matter's only docketed NRC application is for the **Kentucky**
 facility: docket **70-7040** (10 CFR Part 70, special nuclear material),
 filed September 28, 2026, accepted for docketing October 29, 2026, with an
 EIS scoping notice published November 27, 2026 (91 FR 76798) and the NRC's
-projected review-completion date set for **April 2028**. We're not tracking
-the Kentucky timeline here; this site covers the Texas proposal. But the
-Kentucky application matters for one reason: the enrichment technology is
-redacted as a trade secret, and a Texas facility would presumably use the
-same proprietary process. Whatever General Matter builds in Caldwell County
-would almost certainly be the same method the NRC is reviewing in Kentucky
-right now.
+projected review-completion date set for **April 2028**. The Kentucky
+application matters for one reason: the enrichment technology is redacted as a
+trade secret, and a Texas facility would presumably use the same proprietary
+process the NRC is reviewing in Kentucky.
 
 The Kentucky application is public in
 [ADAMS](https://adams-search.nrc.gov/home) (environmental report
 [ML26273A150](https://www.nrc.gov/docs/ML2627/ML26273A150.pdf); NRC
 acceptance letter [ML26300A017](https://www.nrc.gov/docs/ML2630/ML26300A017.pdf)),
 so it is the closest thing to a public technical description of what General
-Matter actually does, to the extent anything is public. The company has said
-it will disclose "basic details" of its method "in the coming months"; CEO
-Scott Nolan has described it as "novel technology but not novel physics." The
-application also incorporates parts of the environmental work done for Global
-Laser Enrichment's neighboring Paducah laser-enrichment project as a
-reference. If and when a Texas docket appears, the Kentucky file will be the
-baseline for comparing what changed.
+Matter does. The company has said it will disclose "basic details" of its
+method "in the coming months"; CEO Scott Nolan has described it as "novel
+technology but not novel physics." The application also incorporates parts of
+the environmental work done for Global Laser Enrichment's neighboring Paducah
+laser-enrichment project. If and when a Texas docket appears, the Kentucky
+file will be the baseline for comparing what changed.
 
-None of the above is a Texas filing. If General Matter pursues TUEF, an
-NRC application for a Texas site does not yet exist in the public record.
-Watch [ADAMS](https://adams-search.nrc.gov/home) and the [NRC's material
-licensing pages](https://www.nrc.gov/licensing-applications/) for a new
-docket.
+None of this is a Texas filing. If General Matter pursues TUEF, a Texas
+docket does not yet exist in the public record. Watch [ADAMS](https://adams-search.nrc.gov/home)
+and the [NRC's material licensing pages](https://www.nrc.gov/licensing-applications/)
+for one to appear.
 
 ## The company
 
@@ -129,5 +121,3 @@ vertical integration" playbook to nuclear fuel.
 5. How do the Kentucky incentives (KEDA's $23.8 million package, contingent
    on 450 jobs) interact with the Texas development grant for the same
    company's fuel cycle?
-
-This page will be updated as the record develops.

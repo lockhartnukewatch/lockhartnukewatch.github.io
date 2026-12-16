@@ -7,7 +7,8 @@ description: "General Matter, the Peter Thiel-backed enrichment startup, won up 
 January 2024, headquartered in Los Angeles with an engineering office in San
 Francisco. Its CEO, **Scott Nolan**, is a Founders Fund partner and a former
 early SpaceX employee; the company's board includes **Peter Thiel**, and former
-Senator **John Kerry** has been reported as an adviser. The company's
+Senator **John Kerry** has been reported as a
+[backer](https://heatmap.news/energy/general-matter-nrc-approval). The company's
 flagship project is a $1.5 billion LEU/HALEU enrichment plant on 100 leased
 acres of the Department of Energy's former Paducah Gaseous Diffusion Plant site
 in McCracken County, Kentucky.
@@ -92,22 +93,11 @@ franchise-tax registration exists (account 32107277181, registered July 28,
 2026) with a mailing address at 5900 Balcones Dr, Austin, a serviced office
 rather than a facility.
 
-Founders: Scott Nolan (CEO), Ashby Bridges, Drew DeWalt, Lee Robinson (COO).
-Nolan is a partner at Founders Fund and an early SpaceX employee (Falcon
-propulsion, Dragon subsystems); he previously worked at Bain & Company.
-
-Peter Thiel joined the board in April 2025 alongside a $50 million round;
-John Kerry has been reported as an adviser. The company says its $215.6
-million Paducah manufacturing investment is entirely private money, though it
-is eligible for (and received) Kentucky tax incentives: a 15-year, $23.8
-million KEDA package contingent on 450 Kentucky jobs at an average $71.50/hour
-plus benefits, plus $1.9 million under the Kentucky Enterprise Initiative Act.
-
-Headcount is roughly 200 as of late 2026, per Nolan, up from about 23 a year
-earlier per LinkedIn-derived trackers. Products: low-enriched uranium (LEU)
-and high-assay low-enriched uranium (HALEU). Nolan has said the goal is to
-halve the cost of HALEU enrichment and to apply the SpaceX "first principles,
-vertical integration" playbook to nuclear fuel.
+Headcount appears to be roughly 200 as of late 2026, per Nolan, up from about
+23 a year earlier. Products: low-enriched uranium (LEU) and high-assay
+low-enriched uranium (HALEU). Nolan has said the goal is to halve the cost of
+HALEU enrichment and to apply the SpaceX "first principles, vertical
+integration" playbook to nuclear fuel.
 
 ## Open questions
 
@@ -118,6 +108,3 @@ vertical integration" playbook to nuclear fuel.
 3. What enrichment technology is General Matter actually using? The application
    redacts it as a trade secret.
 4. Does the company have Texas state-level political relationships?
-5. How do the Kentucky incentives (KEDA's $23.8 million package, contingent
-   on 450 jobs) interact with the Texas development grant for the same
-   company's fuel cycle?

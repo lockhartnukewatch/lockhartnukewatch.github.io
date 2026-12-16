@@ -29,8 +29,3 @@ The audit is the first structured channel through which the technical details th
 
 The audit format has a limit: Last Energy supplies the documents through its own online reference portal, and the plan asks that the portal be view-only, with access limited to NRC staff and contractors on a need-to-know basis. The audit gives staff the material; it does not give the public a seat in the room where the material is discussed.
 
-## What has not happened
-
-As of December 15, the NRC has not published the Federal Register notice of an opportunity for hearing for the LWA. The only Federal Register document in this matter remains the [November 5 notice of receipt](https://www.federalregister.gov/documents/2026/11/05/2026-22577/last-energy-inc-phased-construction-permit-application-limited-work-authorization). The 60-day hearing-request clock still has not started; [the mechanics are in our December 9 post](/last-energy/updates/2026-12-09-hearing-request-clock-has-not-started/). When the notice publishes, requests and intervention petitions are due within 60 days, and we will post the deadline here the same day.
-
-The [NRC project page](https://www.nrc.gov/licensing-applications/new-reactor-licensing/advanced-reactors/who-were-working-with/advanced-reactor-app-proj/last-energy-inc-caldwell-site-caldwell-county-texas) now lists the same two project managers named in the audit plan: safety project manager Zeinab Farahmandfar (301-415-5111) and environmental project manager Bill Burris (301-415-1621). If you want to put a question or a concern on the record, those are the numbers.

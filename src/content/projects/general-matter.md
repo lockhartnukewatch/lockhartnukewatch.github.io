@@ -75,7 +75,8 @@ acceptance letter [ML26300A017](https://www.nrc.gov/docs/ML2630/ML26300A017.pdf)
 so it is the closest thing to a public technical description of what General
 Matter does. The company has said it will disclose "basic details" of its
 method "in the coming months"; CEO Scott Nolan has described it as "novel
-technology but not novel physics." The application also incorporates parts of
+technology but not novel physics or novel engineering"
+([Heatmap](https://heatmap.news/energy/general-matter-nrc-approval)). The application also incorporates parts of
 the environmental work done for Global Laser Enrichment's neighboring Paducah
 laser-enrichment project. If and when a Texas docket appears, the Kentucky
 file will be the baseline for comparing what changed.
@@ -87,17 +88,20 @@ for one to appear.
 
 ## The company
 
-General Matter was formed January 25, 2024, as a Delaware corporation.
-Headquarters: Los Angeles; engineering office: San Francisco. A Texas
-franchise-tax registration exists (account 32107277181, registered July 28,
-2026) with a mailing address at 5900 Balcones Dr, Austin, a serviced office
-rather than a facility.
+General Matter was formed January 25, 2024, as a Delaware corporation
+([SAM.gov record via Sweetspot](https://www.sweetspot.so/markets/federal/contractors/general-matter-inc-xft2ame5fub3/)).
+The company's [LinkedIn](https://www.linkedin.com/company/generalmatter/)
+lists its headquarters as Los Angeles, with an office in San Francisco. A
+Texas franchise-tax registration exists (account 32107277181, [registered
+July 28, 2026](https://comptroller.texas.gov/taxes/franchise/account-status/search/32107277181))
+with a mailing address at 5900 Balcones Dr, Austin, a serviced office rather
+than a facility.
 
 Headcount appears to be roughly 200 as of late 2026, per Nolan, up from about
 23 a year earlier. Products: low-enriched uranium (LEU) and high-assay
 low-enriched uranium (HALEU). Nolan has said the goal is to halve the cost of
 HALEU enrichment and to apply the SpaceX "first principles, vertical
-integration" playbook to nuclear fuel.
+integration" playbook to nuclear fuel ([Reuters](https://www.reuters.com/technology/space/former-spacex-engineer-seeks-help-end-us-dearth-special-uranium-fuel-2024-12-09/)).
 
 ## Open questions
 
